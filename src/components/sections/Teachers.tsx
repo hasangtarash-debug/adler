@@ -49,7 +49,7 @@ export default function Teachers() {
       </div>
           <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-flag-red/10 p-6">
         <p className="max-w-xl text-sm text-[color:var(--muted)]">{t('teachers.cta', { defaultValue: 'یک جلسه‌ی آزمایشی و تعیین سطح رایگان با استاد خودتان رزرو کنید.' })}</p>
-        <a href="#contact" className="btn btn-primary">{t('nav.consult')}</a>
+        <a href="#contact" className="btn btn-primary">{t('nav.contact')}</a>
       </div>
     </section>
   );

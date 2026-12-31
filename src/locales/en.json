@@ -8,7 +8,6 @@
     "grammar": "Grammar",
     "osd": "ÖSD Exam",
     "placement": "Placement Test",
-    "consult": "Study in Germany",
     "teachers": "Teachers",
     "blog": "Blog",
     "contact": "Contact",
@@ -97,7 +96,7 @@
   "levels": {
     "kicker": "Five portals",
     "title": "Five towers, five levels",
-    "sub": "Click a portal to see that level's roadmap.",
+    "sub": "Five towers, five levels, one journey. From the alphabet to C1 — with interactive grammar and simulated ÖSD exams.",
     "duration": "Course length",
     "monster": "Guardian of this tower",
     "enter": "See the grammar of this level"
@@ -182,7 +181,6 @@
     "correct": "Correct answer",
     "wrong": "Wrong answer",
     "restart": "Take the test again",
-    "consult": "Free consultation for your path",
     "levels": {
       "A1": "Start from the alphabet",
       "A2": "A solid foundation",
@@ -197,113 +195,6 @@
       "B2": "Take passive voice, nominalisation and academic writing seriously; register for ÖSD ZB2.",
       "C1": "Practise Konjunktiv I and advanced written style; you are ready for ÖSD ZC1 and for work or study in Germany."
     }
-  },
-  "consult": {
-    "kicker": "Study consulting",
-    "title": "Studying in Germany, from zero to admission",
-    "sub": "From choosing a field and university to preparing documents, language exams, Uni-Assist and the visa — step by step, in Persian.",
-    "stepsTitle": "Seven steps to admission",
-    "costTitle": "Approximate costs",
-    "costNote": "Figures are approximate for the current academic year and change over time. Contact us for exact numbers.",
-    "univTitle": "Universities and paths",
-    "cta": "Book a free consultation",
-    "steps": [
-      {
-        "n": "01",
-        "title": "Field and university",
-        "text": "We compare equivalent programmes, rankings, cities and living costs, and pick three realistic options."
-      },
-      {
-        "n": "02",
-        "title": "Document check",
-        "text": "We check transcripts, diplomas and degrees against Anabin and Uni-Assist: certified translation, verification and equivalence."
-      },
-      {
-        "n": "03",
-        "title": "Language and certificate",
-        "text": "We define your exam path: ÖSD, Goethe or Telc — and we know the level each programme requires and its deadlines."
-      },
-      {
-        "n": "04",
-        "title": "Application and Uni-Assist",
-        "text": "We prepare the forms, the motivation letter and the document folder, and send everything before the deadline."
-      },
-      {
-        "n": "05",
-        "title": "Blocked account and insurance",
-        "text": "Sperrkonto, student health insurance and enrolment fees — in the right order and at the right time."
-      },
-      {
-        "n": "06",
-        "title": "Student visa",
-        "text": "We prepare you for the embassy appointment, rehearse common questions and organise financial documents and motivation letter."
-      },
-      {
-        "n": "07",
-        "title": "Arrival and residence",
-        "text": "Enrolment, Anmeldung, residence permit renewal and your first days in a new city — we stay by your side."
-      }
-    ],
-    "costs": [
-      {
-        "label": "Public university tuition",
-        "value": "€0 to €350 per semester",
-        "note": "Except Baden-Württemberg for non-EU students"
-      },
-      {
-        "label": "Blocked account (Sperrkonto)",
-        "value": "around €12,000 per year",
-        "note": "Updated every year; bank confirmation required"
-      },
-      {
-        "label": "Monthly living costs",
-        "value": "€900 to €1,200",
-        "note": "Big cities cost more; dorms cost less"
-      },
-      {
-        "label": "Student health insurance",
-        "value": "around €130 per month",
-        "note": "Depends on the insurer"
-      }
-    ],
-    "universities": [
-      {
-        "name": "TU München",
-        "city": "Munich",
-        "field": "Engineering, computer science",
-        "level": "B2 / DSH-2"
-      },
-      {
-        "name": "RWTH Aachen",
-        "city": "Aachen",
-        "field": "Mechanical and electrical engineering",
-        "level": "B2 / DSH-2"
-      },
-      {
-        "name": "Universität Heidelberg",
-        "city": "Heidelberg",
-        "field": "Medicine, life sciences",
-        "level": "C1 / DSH-2"
-      },
-      {
-        "name": "TU Berlin",
-        "city": "Berlin",
-        "field": "Architecture, computer science",
-        "level": "B2 / DSH-2"
-      },
-      {
-        "name": "Universität Mannheim",
-        "city": "Mannheim",
-        "field": "Economics, management",
-        "level": "C1"
-      },
-      {
-        "name": "Hochschule München",
-        "city": "Munich",
-        "field": "Applied sciences, industry",
-        "level": "B2"
-      }
-    ]
   },
   "teachers": {
     "kicker": "Teachers",

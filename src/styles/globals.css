@@ -202,3 +202,24 @@ html[lang='en'] body, html[lang='de'] body { font-family: 'Inter', 'Iranian Sans
 @layer components {
   .icon-btn { @apply inline-flex h-9 w-9 items-center justify-center rounded-full border border-[var(--line)] bg-[var(--card)] text-[var(--muted)] transition hover:text-[var(--fg)] hover:border-gold/60; }
 }
+
+/* هیرو سبک: پس‌زمینه‌ی استاتیک جای صحنه‌ی سه‌بعدی */
+.hero-bg {
+  background:
+    radial-gradient(60% 55% at 50% 38%, rgba(196,152,38,0.22), transparent 70%),
+    radial-gradient(45% 45% at 15% 85%, rgba(190,30,38,0.16), transparent 70%),
+    radial-gradient(45% 45% at 85% 15%, rgba(30,30,30,0.35), transparent 70%),
+    #120d0a;
+}
+.hero-logo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(72vw, 460px);
+  height: auto;
+  transform: translate(-50%, -50%);
+  opacity: 0.16;
+  filter: blur(0.4px);
+  user-select: none;
+  pointer-events: none;
+}

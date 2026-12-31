@@ -8,7 +8,6 @@
     "grammar": "Grammatik",
     "osd": "ÖSD-Prüfung",
     "placement": "Einstufungstest",
-    "consult": "Studium in Deutschland",
     "teachers": "Lehrkräfte",
     "blog": "Blog",
     "contact": "Kontakt",
@@ -182,7 +181,6 @@
     "correct": "Richtige Antwort",
     "wrong": "Falsche Antwort",
     "restart": "Test wiederholen",
-    "consult": "Kostenlose Beratung für Ihren Weg",
     "levels": {
       "A1": "Mit dem Alphabet beginnen",
       "A2": "Ein solides Fundament",
@@ -197,113 +195,6 @@
       "B2": "Nehmen Sie Passiv, Nominalisierung und akademisches Schreiben ernst; melden Sie sich für ÖSD ZB2 an.",
       "C1": "Üben Sie Konjunktiv I und gehobenen Schreibstil; Sie sind bereit für ÖSD ZC1 und für Arbeit oder Studium in Deutschland."
     }
-  },
-  "consult": {
-    "kicker": "Studienberatung",
-    "title": "Studium in Deutschland, von null bis zur Zulassung",
-    "sub": "Von der Wahl von Fach und Hochschule bis zu Dokumenten, Sprachprüfung, Uni-Assist und Visum — Schritt für Schritt, auf Persisch.",
-    "stepsTitle": "Sieben Schritte zur Zulassung",
-    "costTitle": "Ungefähre Kosten",
-    "costNote": "Die Zahlen sind Näherungswerte für das aktuelle Studienjahr und ändern sich. Für genaue Zahlen kontaktieren Sie uns.",
-    "univTitle": "Hochschulen und Wege",
-    "cta": "Kostenlose Beratung buchen",
-    "steps": [
-      {
-        "n": "01",
-        "title": "Fach und Hochschule",
-        "text": "Wir vergleichen gleichwertige Studiengänge, Rankings, Städte und Lebenskosten und wählen drei realistische Optionen."
-      },
-      {
-        "n": "02",
-        "title": "Dokumentenprüfung",
-        "text": "Wir prüfen Zeugnisse und Abschlüsse gegen Anabin und Uni-Assist: beglaubigte Übersetzung, Vorprüfung und Gleichwertigkeit."
-      },
-      {
-        "n": "03",
-        "title": "Sprache und Zertifikat",
-        "text": "Wir legen Ihren Prüfungsweg fest: ÖSD, Goethe oder Telc — und wissen, welches Niveau jedes Programm verlangt und welche Fristen gelten."
-      },
-      {
-        "n": "04",
-        "title": "Bewerbung und Uni-Assist",
-        "text": "Wir erstellen Formulare, Motivationsschreiben und Dokumentenmappe und senden alles vor der Frist ab."
-      },
-      {
-        "n": "05",
-        "title": "Sperrkonto und Versicherung",
-        "text": "Sperrkonto, studentische Krankenversicherung und Semesterbeiträge — in der richtigen Reihenfolge und zur richtigen Zeit."
-      },
-      {
-        "n": "06",
-        "title": "Studentenvisum",
-        "text": "Wir bereiten Sie auf den Botschaftstermin vor, üben typische Fragen und ordnen Finanznachweise und Motivationsschreiben."
-      },
-      {
-        "n": "07",
-        "title": "Ankunft und Aufenthalt",
-        "text": "Immatrikulation, Anmeldung, Verlängerung der Aufenthaltserlaubnis und die ersten Tage in einer neuen Stadt — wir bleiben an Ihrer Seite."
-      }
-    ],
-    "costs": [
-      {
-        "label": "Studiengebühren öffentlicher Hochschulen",
-        "value": "0 bis 350 € pro Semester",
-        "note": "Außer Baden-Württemberg für Nicht-EU-Studierende"
-      },
-      {
-        "label": "Sperrkonto",
-        "value": "rund 12.000 € pro Jahr",
-        "note": "Jährlich angepasst; Bankbestätigung erforderlich"
-      },
-      {
-        "label": "Monatliche Lebenskosten",
-        "value": "900 bis 1.200 €",
-        "note": "Große Städte teurer; Wohnheime günstiger"
-      },
-      {
-        "label": "Studentische Krankenversicherung",
-        "value": "rund 130 € pro Monat",
-        "note": "Hängt vom Versicherer ab"
-      }
-    ],
-    "universities": [
-      {
-        "name": "TU München",
-        "city": "München",
-        "field": "Ingenieurwesen, Informatik",
-        "level": "B2 / DSH-2"
-      },
-      {
-        "name": "RWTH Aachen",
-        "city": "Aachen",
-        "field": "Maschinenbau, Elektrotechnik",
-        "level": "B2 / DSH-2"
-      },
-      {
-        "name": "Universität Heidelberg",
-        "city": "Heidelberg",
-        "field": "Medizin, Lebenswissenschaften",
-        "level": "C1 / DSH-2"
-      },
-      {
-        "name": "TU Berlin",
-        "city": "Berlin",
-        "field": "Architektur, Informatik",
-        "level": "B2 / DSH-2"
-      },
-      {
-        "name": "Universität Mannheim",
-        "city": "Mannheim",
-        "field": "Wirtschaft, Management",
-        "level": "C1"
-      },
-      {
-        "name": "Hochschule München",
-        "city": "München",
-        "field": "Angewandte Wissenschaften, Industrie",
-        "level": "B2"
-      }
-    ]
   },
   "teachers": {
     "kicker": "Lehrkräfte",

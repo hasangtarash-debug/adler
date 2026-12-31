@@ -1,7 +1,7 @@
 // ─────────────────────────────────────────────────────────────
 // پرسش‌های پرتکرار
 // ─────────────────────────────────────────────────────────────
-import type { Tri } from './consult';
+import type { Tri } from './types';
 
 export const FAQ: { q: Tri; a: Tri }[] = [
   {
@@ -14,7 +14,7 @@ export const FAQ: { q: Tri; a: Tri }[] = [
   },
   {
     q: { fa: 'برای پذیرش دانشگاه چه سطحی لازم است؟', en: 'Which level do I need for university admission?', de: 'Welches Niveau brauche ich für die Zulassung?' },
-    a: { fa: 'بیشتر رشته‌ها B2 یا C1 می‌خواهند (DSH-2 یا TestDaF 4). برای Ausbildung معمولاً B1 کافی است. در بخش مشاوره‌ی تحصیل جزئیات هر مسیر آمده است.', en: 'Most programmes ask for B2 or C1 (DSH-2 or TestDaF 4). For an Ausbildung, B1 is usually enough. The study-consulting section details each path.', de: 'Die meisten Studiengänge verlangen B2 oder C1 (DSH-2 oder TestDaF 4). Für eine Ausbildung reicht meist B1. Der Studienberatungsbereich erklärt jeden Weg.' },
+    a: { fa: 'بیشتر رشته‌ها B2 یا C1 می‌خواهند (DSH-2 یا TestDaF 4). برای Ausbildung معمولاً B1 کافی است.', en: 'Most programmes ask for B2 or C1 (DSH-2 or TestDaF 4). For an Ausbildung, B1 is usually enough.', de: 'Die meisten Studiengänge verlangen B2 oder C1 (DSH-2 oder TestDaF 4). Für eine Ausbildung reicht meist B1.' },
   },
   {
     q: { fa: 'هزینه‌ی دوره‌ها چقدر است؟', en: 'How much do the courses cost?', de: 'Was kosten die Kurse?' },

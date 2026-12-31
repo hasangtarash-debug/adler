@@ -1,9 +1,7 @@
-import { lazy, Suspense, useRef } from 'react';
+import { useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { goTo } from '../../hooks/useRoute';
 import { useSound } from '../../hooks/useSound';
-
-const HeroScene = lazy(() => import('../three/HeroScene'));
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -12,13 +10,19 @@ export default function Hero() {
 
   return (
     <section id="top" ref={ref} className="relative flex min-h-[100svh] items-center justify-center overflow-hidden bg-[#120d0a] text-[#f6e7cf]">
-      <div className="absolute inset-0" aria-hidden="true">
-        <Suspense fallback={<div className="absolute inset-0 bg-[#120d0a]" />}>
-          <HeroScene />
-        </Suspense>
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0b0807]/70 via-[#120d0a]/20 to-[#0b0807]" />
-        <div className="vignette" />
+      <div className="hero-bg absolute inset-0" aria-hidden="true">
+        <img
+          src={`${import.meta.env.BASE_URL}assets/logo.webp`}
+          alt=""
+          width={420}
+          height={420}
+          fetchPriority="high"
+          decoding="async"
+          className="hero-logo"
+        />
       </div>
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0b0807]/75 via-[#120d0a]/35 to-[#0b0807]" />
+      <div className="vignette" />
 
       <div className="container-x relative z-10 flex flex-col items-center pb-24 pt-32 text-center">
         <p className="eyebrow justify-center text-gold-400">{t('hero.kicker')}</p>

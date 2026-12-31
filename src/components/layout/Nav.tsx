@@ -8,8 +8,8 @@ import { cn } from '../../lib/cn';
 import LangSwitcher from '../ui/LangSwitcher';
 import { SoundToggle, ThemeToggle } from '../ui/Toggles';
 
-const LINKS = ['levels', 'grammar', 'osd', 'placement', 'consult', 'teachers', 'faq', 'blog', 'contact'] as const;
-const MENU = ['story', 'levels', 'grammar', 'osd', 'placement', 'consult', 'teachers', 'testimonials', 'faq', 'blog', 'newsletter', 'contact'] as const;
+const LINKS = ['levels', 'grammar', 'osd', 'placement', 'teachers', 'faq', 'blog', 'contact'] as const;
+const MENU = ['story', 'levels', 'grammar', 'osd', 'placement', 'teachers', 'testimonials', 'faq', 'blog', 'newsletter', 'contact'] as const;
 
 export default function Nav() {
   const { t, i18n } = useTranslation();

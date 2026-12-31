@@ -10,7 +10,6 @@ import Levels from './components/sections/Levels';
 import Grammar from './components/sections/Grammar';
 import Osd from './components/sections/Osd';
 import Placement from './components/sections/Placement';
-import Consult from './components/sections/Consult';
 import Teachers from './components/sections/Teachers';
 import Testimonials from './components/sections/Testimonials';
 import Faq from './components/sections/Faq';
@@ -63,7 +62,6 @@ export default function App() {
             <Hero />
             <Levels />
             <Placement />
-            <Consult />
             <Contact />
           </>
         ) : (

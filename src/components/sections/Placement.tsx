@@ -173,8 +173,8 @@ export default function Placement() {
               </div>
 
               <div className="mt-7 flex flex-wrap justify-center gap-3">
-                <button onClick={() => goTo('consult')} className="rounded-full bg-flag-red px-6 py-3 text-sm font-semibold text-white">
-                  {t('placement.consult')}
+                <button onClick={() => goTo('contact')} className="rounded-full bg-flag-red px-6 py-3 text-sm font-semibold text-white">
+                  {t('nav.contact')}
                 </button>
                 <button onClick={start} className="rounded-full border border-[color:var(--line)] px-6 py-3 text-sm">
                   {t('placement.restart')}

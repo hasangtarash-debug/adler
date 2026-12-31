@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { SITE, telHref } from '../../config/site.config';
 import { goTo, sectionHref } from '../../hooks/useRoute';
 
-const LINKS = ['levels', 'grammar', 'osd', 'placement', 'consult', 'teachers', 'blog', 'contact'] as const;
+const LINKS = ['levels', 'grammar', 'osd', 'placement', 'teachers', 'blog', 'contact'] as const;
 
 export default function Footer() {
   const { t, i18n } = useTranslation();
