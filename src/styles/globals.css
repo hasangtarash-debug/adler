@@ -3,13 +3,24 @@
 @tailwind utilities;
 
 /* ─────────────────────────────────────────────────────────────
-   متغیرهای رنگ — تم روشن (کاغذی/کرم) و تم تیره (مشکیِ پرچم)
+   فونت اصلی سایت — Iranian Sans
+   ───────────────────────────────────────────────────────────── */
+@font-face {
+  font-family: 'Iranian Sans';
+  src: url('/assets/fonts/IranianSans.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   متغیرهای رنگ — تم روشن (زرد آرام) و تم تیره (مشکیِ پرچم)
    ───────────────────────────────────────────────────────────── */
 :root {
-  --bg: #f3e4cb;
-  --bg-2: #e9d3ae;
-  --fg: #1d1d1b;
-  --muted: #5c4a3a;
+  --bg: #f4e2a4;
+  --bg-2: #ecd57f;
+  --fg: #1a1917;
+  --muted: #4a3d22;
   --line: rgba(29, 29, 27, 0.14);
   --card: rgba(255, 249, 238, 0.7);
   --card-line: rgba(92, 56, 42, 0.18);
@@ -41,13 +52,13 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: 'Vazirmatn', Tahoma, system-ui, sans-serif;
+  font-family: 'Iranian Sans', 'Vazirmatn', Tahoma, system-ui, sans-serif;
   overflow-x: hidden;
   transition: background-color 0.6s ease, color 0.6s ease;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
-html[lang='en'] body, html[lang='de'] body { font-family: 'Inter', system-ui, sans-serif; }
+html[lang='en'] body, html[lang='de'] body { font-family: 'Inter', 'Iranian Sans', system-ui, sans-serif; }
 
 ::selection { background: #d22e15; color: #fff7e6; }
 

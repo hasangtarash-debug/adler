@@ -26,10 +26,4 @@ export const TEACHERS: Teacher[] = [
     role: { fa: 'استاد مکالمه و Sprechen', en: 'Speaking & Conversation Teacher', de: 'Lehrerin für Sprechen & Konversation' },
     spec: { fa: 'مکالمه‌ی روزمره، تلفظ، مصاحبه‌ی ویزا', en: 'Everyday conversation, pronunciation, visa interviews', de: 'Alltagskonversation, Aussprache, Visum-Interviews' },
   },
-  {
-    id: 'mahdi', initials: 'MK', flag: 'gold', exp: '۷',
-    name: { fa: 'مهدی کاظمی', en: 'Mahdi Kazemi', de: 'Mahdi Kazemi' },
-    role: { fa: 'مشاور تحصیل و آزمون', en: 'Study & Exam Consultant', de: 'Studien- & Prüfungsberater' },
-    spec: { fa: 'Uni-Assist، انگیزه‌نامه، نقشه‌ی راه پذیرش', en: 'Uni-Assist, motivation letters, admission roadmap', de: 'Uni-Assist, Motivationsschreiben, Zulassungsplan' },
-  },
 ];

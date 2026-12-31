@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { scrollToId } from '../../hooks/useLenis';
+import { goTo, sectionHref, useRoute } from '../../hooks/useRoute';
 import { useBodyLock } from '../../hooks/useMisc';
 import { useAudio } from '../../lib/audio';
 import { SITE } from '../../config/site.config';
@@ -8,7 +8,8 @@ import { cn } from '../../lib/cn';
 import LangSwitcher from '../ui/LangSwitcher';
 import { SoundToggle, ThemeToggle } from '../ui/Toggles';
 
-const LINKS = ['levels', 'grammar', 'osd', 'placement', 'consult', 'teachers', 'blog', 'contact'] as const;
+const LINKS = ['levels', 'grammar', 'osd', 'placement', 'consult', 'teachers', 'faq', 'blog', 'contact'] as const;
+const MENU = ['story', 'levels', 'grammar', 'osd', 'placement', 'consult', 'teachers', 'testimonials', 'faq', 'blog', 'newsletter', 'contact'] as const;
 
 export default function Nav() {
   const { t, i18n } = useTranslation();
@@ -17,6 +18,7 @@ export default function Nav() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   useBodyLock(open);
+  const route = useRoute();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -33,7 +35,7 @@ export default function Nav() {
 
   const go = (id: string) => {
     setOpen(false);
-    scrollToId(id);
+    goTo(id);
   };
 
   return (
@@ -50,7 +52,11 @@ export default function Nav() {
             onClick={(e) => { e.preventDefault(); go('top'); }}
             className="display flex items-center gap-2 text-xl font-black tracking-tight"
           >
-            <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-[#6b0204] via-flag-red to-gold-500 text-sm text-[#fff8e8]">E</span>
+            <img
+              src={`${import.meta.env.BASE_URL}assets/logo.webp`}
+              alt={brand}
+              className="h-9 w-9 rounded-full object-cover ring-1 ring-[var(--card-line)]"
+            />
             <span>{brand}</span>
           </a>
 
@@ -58,9 +64,12 @@ export default function Nav() {
             {LINKS.map((id) => (
               <a
                 key={id}
-                href={`#${id}`}
+                href={sectionHref(id)}
                 onClick={(e) => { e.preventDefault(); go(id); }}
-                className="rounded-full px-3 py-2 text-[13px] font-semibold text-[var(--muted)] transition-colors hover:bg-[var(--card)] hover:text-[var(--fg)]"
+                className={cn(
+                  'rounded-full px-3 py-2 text-[13px] font-semibold transition-colors hover:bg-[var(--card)] hover:text-[var(--fg)]',
+                  route === id ? 'text-[var(--fg)]' : 'text-[var(--muted)]',
+                )}
               >
                 {t(`nav.${id}`)}
               </a>
@@ -106,12 +115,15 @@ export default function Nav() {
         >
           <p className="eyebrow">{t('nav.menu')}</p>
           <nav className="mt-6 flex flex-col" aria-label={t('nav.menu')}>
-            {LINKS.map((id, i) => (
+            {MENU.map((id, i) => (
               <a
                 key={id}
-                href={`#${id}`}
+                href={sectionHref(id)}
                 onClick={(e) => { e.preventDefault(); go(id); }}
-                className="display border-b border-[var(--line)] py-4 text-lg font-bold transition-colors hover:text-gold-500"
+                className={cn(
+                  'display border-b border-[var(--line)] py-4 text-lg font-bold transition-colors hover:text-gold-500',
+                  route === id && 'text-flag-red',
+                )}
               >
                 <span className="kicker-num me-3 text-xs">{String(i + 1).padStart(2, '0')}</span>
                 {t(`nav.${id}`)}

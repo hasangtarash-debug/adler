@@ -5,7 +5,7 @@ import SectionHead from '../ui/SectionHead';
 import { PLACEMENT_QUESTIONS } from '../../data/placementTest';
 import { LEVELS, type LevelId } from '../../config/levels.config';
 import { pickLang } from '../../lib/format';
-import { scrollToId } from '../../hooks/useLenis';
+import { goTo } from '../../hooks/useRoute';
 
 const ORDER: LevelId[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const TOTAL = 25;
@@ -172,7 +172,7 @@ export default function Placement() {
               </div>
 
               <div className="mt-7 flex flex-wrap justify-center gap-3">
-                <button onClick={() => scrollToId('consult')} className="rounded-full bg-flag-red px-6 py-3 text-sm font-semibold text-white">
+                <button onClick={() => goTo('consult')} className="rounded-full bg-flag-red px-6 py-3 text-sm font-semibold text-white">
                   {t('placement.consult')}
                 </button>
                 <button onClick={start} className="rounded-full border border-[color:var(--line)] px-6 py-3 text-sm">

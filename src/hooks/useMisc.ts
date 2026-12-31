@@ -57,8 +57,12 @@ export function useCountUp(target: number, active: boolean, duration = 1400) {
 
 export function useTheme() {
   const [theme, setTheme] = useState<'dark' | 'light'>(() => {
-    if (typeof document === 'undefined') return 'dark';
-    return document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+    if (typeof document === 'undefined') return 'light';
+    try {
+      const saved = localStorage.getItem('edler.theme');
+      if (saved === 'dark' || saved === 'light') return saved;
+    } catch { /* noop */ }
+    return 'light';
   });
   useEffect(() => {
     const root = document.documentElement;

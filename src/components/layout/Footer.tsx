@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { SITE, telHref } from '../../config/site.config';
-import { scrollToId } from '../../hooks/useLenis';
+import { goTo, sectionHref } from '../../hooks/useRoute';
 
 const LINKS = ['levels', 'grammar', 'osd', 'placement', 'consult', 'teachers', 'blog', 'contact'] as const;
 
@@ -14,7 +14,7 @@ export default function Footer() {
     <footer className="relative border-t border-[var(--line)] bg-[var(--bg-2)] py-16">
       <div className="container-x grid gap-10 md:grid-cols-12">
         <div className="md:col-span-5">
-          <a href="#top" onClick={(e) => { e.preventDefault(); scrollToId('top'); }} className="display text-2xl font-black tracking-tight">
+          <a href="#top" onClick={(e) => { e.preventDefault(); goTo('top'); }} className="display text-2xl font-black tracking-tight">
             Adler<span className="text-flag-red">.</span>
           </a>
           <p className="mt-3 max-w-sm text-sm leading-7 text-[var(--muted)]">{slogan}</p>
@@ -26,7 +26,7 @@ export default function Footer() {
           <ul className="mt-4 grid grid-cols-2 gap-y-2 text-sm">
             {LINKS.map((id) => (
               <li key={id}>
-                <a href={`#${id}`} onClick={(e) => { e.preventDefault(); scrollToId(id); }} className="text-[var(--muted)] transition-colors hover:text-gold-500">
+                <a href={sectionHref(id)} onClick={(e) => { e.preventDefault(); goTo(id); }} className="text-[var(--muted)] transition-colors hover:text-gold-500">
                   {t(`nav.${id}`)}
                 </a>
               </li>

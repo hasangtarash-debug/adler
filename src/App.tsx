@@ -17,7 +17,8 @@ import Faq from './components/sections/Faq';
 import Blog from './components/sections/Blog';
 import Newsletter from './components/sections/Newsletter';
 import Contact from './components/sections/Contact';
-import { useLenis } from './hooks/useLenis';
+import { useLenis, scrollToId } from './hooks/useLenis';
+import { consumePending, useRoute } from './hooks/useRoute';
 import { usePrefersReducedMotion } from './hooks/useMisc';
 import { SITE } from './config/site.config';
 
@@ -25,6 +26,17 @@ export default function App() {
   const { t, i18n } = useTranslation();
   const reduced = usePrefersReducedMotion();
   useLenis(!reduced);
+  const route = useRoute();
+
+  useEffect(() => {
+    if (route === 'home') {
+      const pending = consumePending();
+      if (pending) requestAnimationFrame(() => scrollToId(pending));
+      else window.scrollTo(0, 0);
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [route]);
 
   useEffect(() => {
     document.documentElement.classList.toggle('fa', i18n.language === 'fa');
@@ -40,25 +52,32 @@ export default function App() {
         <meta property="og:description" content={t('meta.desc')} />
         <meta property="og:type" content="website" />
         <meta property="og:url" content={SITE.url} />
-        <meta property="og:image" content={`${import.meta.env.BASE_URL}og-image.jpg`} />
+        <meta property="og:image" content={`${import.meta.env.BASE_URL}assets/logo.webp`} />
         <meta name="twitter:card" content="summary_large_image" />
       </Helmet>
       <ScrollProgress />
       <Nav />
       <main>
-        <Hero />
-        <Story />
-        <Levels />
-        <Grammar />
-        <Osd />
-        <Placement />
-        <Consult />
-        <Teachers />
-        <Testimonials />
-        <Faq />
-        <Blog />
-        <Newsletter />
-        <Contact />
+        {route === 'home' ? (
+          <>
+            <Hero />
+            <Levels />
+            <Placement />
+            <Consult />
+            <Contact />
+          </>
+        ) : (
+          <div className="pt-[72px]">
+            {route === 'story' && <Story />}
+            {route === 'grammar' && <Grammar />}
+            {route === 'osd' && <Osd />}
+            {route === 'teachers' && <Teachers />}
+            {route === 'testimonials' && <Testimonials />}
+            {route === 'faq' && <Faq />}
+            {route === 'blog' && <Blog />}
+            {route === 'newsletter' && <Newsletter />}
+          </div>
+        )}
       </main>
       <Footer />
     </>

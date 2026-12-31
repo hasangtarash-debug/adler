@@ -27,7 +27,7 @@ export default {
         moss: '#6B7A3A',
       },
       fontFamily: {
-        fa: ['Vazirmatn', 'Tahoma', 'sans-serif'],
+        fa: ['Iranian Sans', 'Vazirmatn', 'Tahoma', 'sans-serif'],
         latin: ['Inter', 'system-ui', 'sans-serif'],
         cinzel: ['Cinzel', 'serif'],
       },

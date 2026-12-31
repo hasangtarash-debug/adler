@@ -3,7 +3,7 @@ import SectionHead from '../ui/SectionHead';
 import Reveal from '../ui/Reveal';
 import { LEVELS } from '../../config/levels.config';
 import { pickLang } from '../../lib/format';
-import { scrollToId } from '../../hooks/useLenis';
+import { goTo } from '../../hooks/useRoute';
 
 export default function Levels() {
   const { t, i18n } = useTranslation();
@@ -41,8 +41,8 @@ export default function Levels() {
                 <p className="mt-4 flex-1 text-sm leading-7 text-[var(--muted)]">{pickLang(lv.desc, lang)}</p>
 
                 <a
-                  href="#grammar"
-                  onClick={(e) => { e.preventDefault(); scrollToId('grammar'); }}
+                  href="#/grammar"
+                  onClick={(e) => { e.preventDefault(); goTo('grammar'); }}
                   className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider transition-colors hover:text-gold-500"
                 >
                   {t('levels.enter')}

@@ -1,32 +1,375 @@
 {
-  "meta": { "title": "Edler | Deutschakademie", "desc": "Edler Akademie — Deutsch von A1 bis C1 auf Persisch lernen, die ÖSD-Prüfung vorbereiten und echte Beratung für das Studium in Deutschland erhalten. Live und online." },
-  "nav": { "levels": "Niveaus", "grammar": "Grammatik", "osd": "ÖSD-Prüfung", "placement": "Einstufungstest", "consult": "Studium in Deutschland", "teachers": "Lehrkräfte", "blog": "Blog", "contact": "Kontakt", "menu": "Menü", "close": "Schließen" },
-  "common": { "play": "Ton an", "mute": "Ton aus", "theme": "Hell / Dunkel", "loading": "Die Tore öffnen sich…", "learnMore": "Mehr erfahren", "start": "Reise beginnen", "next": "Weiter", "prev": "Zurück", "submit": "Absenden", "sending": "Wird gesendet…", "success": "Ihre Nachricht ist angekommen", "error": "Senden fehlgeschlagen; bitte erneut versuchen", "required": "Dieses Feld ist erforderlich", "email": "Ungültige E-Mail-Adresse", "phone": "Ungültige Telefonnummer", "submitAnother": "Weitere Nachricht senden", "back": "Zurück", "viewAll": "Alle ansehen", "startExam": "Test starten", "question": "Frage", "of": "von", "score": "Punkte" },
-  "hero": { "kicker": "Edler Deutschakademie", "titleA": "Vom Tor zum Gipfel", "titleB": "Erobere die deutsche Sprache", "sub": "Fünf Türme, fünf Niveaus, eine Reise. Vom Alphabet bis C1 — mit interaktiver Grammatik, simulierten ÖSD-Prüfungen und echter Beratung fürs Studium in Deutschland.", "ctaA": "Kostenloser Einstufungstest", "ctaB": "Das Schloss der Niveaus betreten", "scroll": "Zum Eintreten scrollen" },
+  "meta": {
+    "title": "Edler | Deutschakademie",
+    "desc": "Edler Akademie — Deutsch von A1 bis C1 auf Persisch lernen, die ÖSD-Prüfung vorbereiten und echte Beratung für das Studium in Deutschland erhalten. Live und online."
+  },
+  "nav": {
+    "levels": "Niveaus",
+    "grammar": "Grammatik",
+    "osd": "ÖSD-Prüfung",
+    "placement": "Einstufungstest",
+    "consult": "Studium in Deutschland",
+    "teachers": "Lehrkräfte",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "menu": "Menü",
+    "close": "Schließen",
+    "story": "Geschichte",
+    "testimonials": "Stimmen",
+    "faq": "FAQ",
+    "newsletter": "Newsletter"
+  },
+  "common": {
+    "play": "Ton an",
+    "mute": "Ton aus",
+    "theme": "Hell / Dunkel",
+    "loading": "Die Tore öffnen sich…",
+    "learnMore": "Mehr erfahren",
+    "start": "Reise beginnen",
+    "next": "Weiter",
+    "prev": "Zurück",
+    "submit": "Absenden",
+    "sending": "Wird gesendet…",
+    "success": "Ihre Nachricht ist angekommen",
+    "error": "Senden fehlgeschlagen; bitte erneut versuchen",
+    "required": "Dieses Feld ist erforderlich",
+    "email": "Ungültige E-Mail-Adresse",
+    "phone": "Ungültige Telefonnummer",
+    "submitAnother": "Weitere Nachricht senden",
+    "back": "Zurück",
+    "viewAll": "Alle ansehen",
+    "startExam": "Test starten",
+    "question": "Frage",
+    "of": "von",
+    "score": "Punkte"
+  },
+  "hero": {
+    "kicker": "Edler Deutschakademie",
+    "titleA": "Vom Tor zum Gipfel",
+    "titleB": "Erobere die deutsche Sprache",
+    "sub": "Fünf Türme, fünf Niveaus, eine Reise. Vom Alphabet bis C1 — mit interaktiver Grammatik, simulierten ÖSD-Prüfungen und echter Beratung fürs Studium in Deutschland.",
+    "ctaA": "Kostenloser Einstufungstest",
+    "ctaB": "Das Schloss der Niveaus betreten",
+    "scroll": "Zum Eintreten scrollen"
+  },
   "story": {
     "kicker": "Sieben Szenen einer Reise",
     "title": "Die Geschichte der Eroberung",
     "sub": "Jede Szene ist eine Station; scrollen Sie und gehen Sie durch das Tor.",
     "acts": [
-      { "n": "01", "title": "Das Tor des Anfangs", "text": "Sie sitzen in einer kleinen Stadt und denken an Deutschland: Studium, Arbeit, Leben. Der erste Schritt ist Angst — aber das Tor steht offen." },
-      { "n": "02", "title": "Ein Alphabet, das spricht", "text": "Ah, beh, tseh. Fünfundzwanzig neue Buchstaben mit Lauten, die das Persische Ihnen nie gezeigt hat. Im Wasserturm ist das Alphabet keine Wand mehr, sondern ein Schlüssel." },
-      { "n": "03", "title": "Hüter der Vergangenheit", "text": "„Ich habe gemacht.“ Ab hier können Sie sagen, was Sie gestern getan haben. Der Dämon des Perfekts fällt, und Sie werden zum Erzähler." },
-      { "n": "04", "title": "Die Brücke der Relativsätze", "text": "Die Sätze werden länger. „Der Mann, der…“ — Sie sagen nicht mehr nur, Sie beschreiben. Der Relativsatz-Troll wartet im Eisenturm." },
-      { "n": "05", "title": "Die gepanzerte Festung", "text": "Akademisches Schreiben: Passiv, Nominalisierung, Konnektoren. Hier geht die Sprache vom Sprechen zum Argumentieren über." },
-      { "n": "06", "title": "Der Zitatdrache", "text": "Konjunktiv I, Nominalstil, Modalpartikeln. Der Drache spricht mit Feuer, aber Sie verstehen jetzt, was er sagt." },
-      { "n": "07", "title": "Der Gipfel Edler", "text": "Hissen Sie die Fahne. Sie sind kein Lernender mehr; Sie sind ein Sprachbenutzer. Deutschland ist für Sie kein Land mehr — es ist ein Zuhause." }
+      {
+        "n": "01",
+        "title": "Das Tor des Anfangs",
+        "text": "Sie sitzen in einer kleinen Stadt und denken an Deutschland: Studium, Arbeit, Leben. Der erste Schritt ist Angst — aber das Tor steht offen."
+      },
+      {
+        "n": "02",
+        "title": "Ein Alphabet, das spricht",
+        "text": "Ah, beh, tseh. Fünfundzwanzig neue Buchstaben mit Lauten, die das Persische Ihnen nie gezeigt hat. Im Wasserturm ist das Alphabet keine Wand mehr, sondern ein Schlüssel."
+      },
+      {
+        "n": "03",
+        "title": "Hüter der Vergangenheit",
+        "text": "„Ich habe gemacht.“ Ab hier können Sie sagen, was Sie gestern getan haben. Der Dämon des Perfekts fällt, und Sie werden zum Erzähler."
+      },
+      {
+        "n": "04",
+        "title": "Die Brücke der Relativsätze",
+        "text": "Die Sätze werden länger. „Der Mann, der…“ — Sie sagen nicht mehr nur, Sie beschreiben. Der Relativsatz-Troll wartet im Eisenturm."
+      },
+      {
+        "n": "05",
+        "title": "Die gepanzerte Festung",
+        "text": "Akademisches Schreiben: Passiv, Nominalisierung, Konnektoren. Hier geht die Sprache vom Sprechen zum Argumentieren über."
+      },
+      {
+        "n": "06",
+        "title": "Der Zitatdrache",
+        "text": "Konjunktiv I, Nominalstil, Modalpartikeln. Der Drache spricht mit Feuer, aber Sie verstehen jetzt, was er sagt."
+      },
+      {
+        "n": "07",
+        "title": "Der Gipfel Edler",
+        "text": "Hissen Sie die Fahne. Sie sind kein Lernender mehr; Sie sind ein Sprachbenutzer. Deutschland ist für Sie kein Land mehr — es ist ein Zuhause."
+      }
     ]
   },
-  "levels": { "kicker": "Fünf Portale", "title": "Fünf Türme, fünf Niveaus", "sub": "Klicken Sie auf ein Portal, um den Weg dieses Niveaus zu sehen.", "duration": "Kursdauer", "monster": "Hüter dieses Turms", "enter": "Die Grammatik dieses Niveaus ansehen" },
-  "grammar": { "kicker": "Grammatikbibliothek", "title": "Grammatik von A1 bis C1", "sub": "62 Themen mit persischen Erklärungen, drei dreisprachigen Beispielen, einer interaktiven Übung und einem Hinweis zu typischen Fehlern von Persischsprachigen.", "search": "Themen suchen…", "all": "Alle", "example": "Beispiel", "tip": "Hinweis für Persischsprachige", "exercise": "Übung", "check": "Antwort prüfen", "correct": "Richtig!", "wrong": "Nicht ganz; die richtige Antwort ist:", "explain": "Erklärung", "empty": "Keine Themen passen zu dieser Suche.", "count": "Themen" },
-  "osd": { "kicker": "Prüfungsvorbereitung", "title": "ÖSD: der Weg zum Zertifikat", "sub": "Die österreichische Deutschprüfung, anerkannt in Österreich, Deutschland und der Schweiz — für die Hochschulzulassung und das Visum.", "partsTitle": "Die vier Prüfungsteile", "tipsTitle": "Fünf Grundsätze des Übens", "levelsTitle": "Welches Niveau sollen Sie wählen?", "parts": [ { "name": "Lesen", "fa": "Lesen", "desc": "Drei Texte zu Alltags- und Amtsthemen; Multiple Choice, Zuordnung und Lückentext." }, { "name": "Hören", "fa": "Hören", "desc": "Dreizehn bis fünfzehn kurze und lange Aufnahmen, vom Ladengespräch bis zu Radionachrichten, teils zweimal gehört." }, { "name": "Schreiben", "fa": "Schreiben", "desc": "Zwei Texte: ein formeller oder informeller Brief und ein argumentativer Text, bewertet nach Aufgabenbewältigung, Kohärenz und Wortschatz." }, { "name": "Sprechen", "fa": "Sprechen", "desc": "Drei Teile: sich vorstellen, ein zweiteiliges Bildgespräch und Optionen abwägen. Ihr Gesprächspartner ist ein Prüfer." } ], "tips": [ { "title": "30 Minuten jeden Tag", "text": "Dreißig Minuten täglich schlagen zwei Stunden am Wochenende; das Gehirn baut Sprache durch kurze Wiederholung." }, { "title": "Laut lesen", "text": "Ohr und Mund müssen gemeinsam üben. Lautes Lesen trainiert Aussprache und Satzmelodie zugleich." }, { "title": "Schreiben, dann korrigieren", "text": "Schreiben Sie jede Woche einen formellen Brief und prüfen Sie ihn nach den ÖSD-Kriterien: Aufgabe, Kohärenz, Wortschatz, Grammatik." }, { "title": "Probeexamen mit Zeit", "text": "Üben Sie auch zu Hause mit der Uhr; Zeitmanagement ist im Lesen und Schreiben die halbe Punktzahl." }, { "title": "Mit einem Partner sprechen", "text": "Ein fünfzehnminütiges Gespräch mit einem Mitlernenden hilft dem Sprechen mehr als eine Stunde Grammatik." } ], "levelNote": "Deutsche Hochschulen verlangen meist B2 oder C1; für eine Ausbildung reicht B1." },
-  "placement": { "kicker": "Einstufung", "title": "Adaptiver Einstufungstest", "sub": "25 Fragen. Jede richtige Antwort hebt die nächste Frage ein wenig an — am Ende erhalten Sie Ihr Niveau und Ihren Weg.", "start": "Test starten", "progress": "Fortschritt", "resultTitle": "Ihr vorgeschlagenes Niveau", "resultSub": "Nach Ihren Antworten beginnen Sie hier:", "correct": "Richtige Antwort", "wrong": "Falsche Antwort", "restart": "Test wiederholen", "consult": "Kostenlose Beratung für Ihren Weg", "levels": { "A1": "Mit dem Alphabet beginnen", "A2": "Ein solides Fundament", "B1": "Selbstständig in der Sprache", "B2": "Bereit für die Hochschule", "C1": "Meisterschaft" }, "advice": { "A1": "Beginnen Sie mit dem A1-Kurs und der Grammatikbibliothek dieser Seite; täglich 20 Minuten Grammatik und 10 Minuten Hören.", "A2": "Beginnen Sie A2 mit Fokus auf Perfekt, Dativ-/Akkusativpräpositionen und Nebensätze.", "B1": "Konzentrieren Sie sich auf Konjunktiv II, Relativsätze und formelle Briefe; nächstes Ziel: ÖSD ZB1.", "B2": "Nehmen Sie Passiv, Nominalisierung und akademisches Schreiben ernst; melden Sie sich für ÖSD ZB2 an.", "C1": "Üben Sie Konjunktiv I und gehobenen Schreibstil; Sie sind bereit für ÖSD ZC1 und für Arbeit oder Studium in Deutschland." } },
-  "consult": { "kicker": "Studienberatung", "title": "Studium in Deutschland, von null bis zur Zulassung", "sub": "Von der Wahl von Fach und Hochschule bis zu Dokumenten, Sprachprüfung, Uni-Assist und Visum — Schritt für Schritt, auf Persisch.", "stepsTitle": "Sieben Schritte zur Zulassung", "costTitle": "Ungefähre Kosten", "costNote": "Die Zahlen sind Näherungswerte für das aktuelle Studienjahr und ändern sich. Für genaue Zahlen kontaktieren Sie uns.", "univTitle": "Hochschulen und Wege", "cta": "Kostenlose Beratung buchen", "steps": [ { "n": "01", "title": "Fach und Hochschule", "text": "Wir vergleichen gleichwertige Studiengänge, Rankings, Städte und Lebenskosten und wählen drei realistische Optionen." }, { "n": "02", "title": "Dokumentenprüfung", "text": "Wir prüfen Zeugnisse und Abschlüsse gegen Anabin und Uni-Assist: beglaubigte Übersetzung, Vorprüfung und Gleichwertigkeit." }, { "n": "03", "title": "Sprache und Zertifikat", "text": "Wir legen Ihren Prüfungsweg fest: ÖSD, Goethe oder Telc — und wissen, welches Niveau jedes Programm verlangt und welche Fristen gelten." }, { "n": "04", "title": "Bewerbung und Uni-Assist", "text": "Wir erstellen Formulare, Motivationsschreiben und Dokumentenmappe und senden alles vor der Frist ab." }, { "n": "05", "title": "Sperrkonto und Versicherung", "text": "Sperrkonto, studentische Krankenversicherung und Semesterbeiträge — in der richtigen Reihenfolge und zur richtigen Zeit." }, { "n": "06", "title": "Studentenvisum", "text": "Wir bereiten Sie auf den Botschaftstermin vor, üben typische Fragen und ordnen Finanznachweise und Motivationsschreiben." }, { "n": "07", "title": "Ankunft und Aufenthalt", "text": "Immatrikulation, Anmeldung, Verlängerung der Aufenthaltserlaubnis und die ersten Tage in einer neuen Stadt — wir bleiben an Ihrer Seite." } ], "costs": [ { "label": "Studiengebühren öffentlicher Hochschulen", "value": "0 bis 350 € pro Semester", "note": "Außer Baden-Württemberg für Nicht-EU-Studierende" }, { "label": "Sperrkonto", "value": "rund 12.000 € pro Jahr", "note": "Jährlich angepasst; Bankbestätigung erforderlich" }, { "label": "Monatliche Lebenskosten", "value": "900 bis 1.200 €", "note": "Große Städte teurer; Wohnheime günstiger" }, { "label": "Studentische Krankenversicherung", "value": "rund 130 € pro Monat", "note": "Hängt vom Versicherer ab" } ], "universities": [ { "name": "TU München", "city": "München", "field": "Ingenieurwesen, Informatik", "level": "B2 / DSH-2" }, { "name": "RWTH Aachen", "city": "Aachen", "field": "Maschinenbau, Elektrotechnik", "level": "B2 / DSH-2" }, { "name": "Universität Heidelberg", "city": "Heidelberg", "field": "Medizin, Lebenswissenschaften", "level": "C1 / DSH-2" }, { "name": "TU Berlin", "city": "Berlin", "field": "Architektur, Informatik", "level": "B2 / DSH-2" }, { "name": "Universität Mannheim", "city": "Mannheim", "field": "Wirtschaft, Management", "level": "C1" }, { "name": "Hochschule München", "city": "München", "field": "Angewandte Wissenschaften, Industrie", "level": "B2" } ] },
-  "teachers": { "kicker": "Lehrkräfte", "title": "Lernen Sie von denen, die den Weg gegangen sind", "sub": "Jede Lehrkraft trägt eine Fahne; eine Farbe, zu der sie gehört.", "role": "Deutschlehrkraft", "exp": "Erfahrung", "spec": "Schwerpunkt" },
-  "testimonials": { "kicker": "Lernergeschichten", "title": "Sie sind durch das Tor gegangen", "sub": "Ein paar echte Geschichten von Lernenden, die heute in Deutschland leben.", "level": "Bestandenes Niveau" },
-  "faq": { "kicker": "Häufige Fragen", "title": "Alles, was Sie wissen müssen", "sub": "Wenn Ihre Antwort hier nicht steht, fragen Sie im Kontaktbereich — wir antworten am selben Tag." },
-  "blog": { "kicker": "Blog", "title": "Notizen zum Lernen", "sub": "Kurze Artikel über Sprache, Prüfungen und Studentenleben.", "read": "Artikel lesen", "minutes": "Min. Lesezeit" },
-  "newsletter": { "kicker": "Newsletter", "title": "Ein Deutschtipp pro Woche", "sub": "Jeden Freitag: eine kurze Übung, ein neues Wort und ein Prüfungstipp. Keine Werbung, kein Lärm.", "placeholder": "Ihre E-Mail", "cta": "Abonnieren", "thanks": "Fertig! Die erste Ausgabe kommt diesen Freitag." },
-  "contact": { "kicker": "Kontakt", "title": "Sprechen Sie mit uns", "sub": "Telefon, WhatsApp oder das Formular — wie es Ihnen passt. Wir antworten innerhalb eines Arbeitstags.", "callTitle": "Rufen Sie uns an", "waTitle": "WhatsApp", "waText": "Hallo! Ich schreibe über die Edler-Website und möchte mich nach Deutschkursen erkundigen.", "formTitle": "Kontaktformular", "name": "Vollständiger Name", "email": "E-Mail", "phone": "Telefonnummer", "levelLabel": "Ihr aktuelles Niveau", "levelLevels": { "A1": "A1 — gerade begonnen", "A2": "A2 — ich habe die Grundlagen", "B1": "B1 — Mittelstufe", "B2": "B2 — fortgeschritten", "C1": "C1 — nahe der Meisterschaft", "none": "Nicht sicher; ich möchte einen Einstufungstest" }, "subject": "Betreff", "message": "Ihre Nachricht", "privacy": "Mit dem Absenden stimmen Sie zu, kontaktiert zu werden. Ihre Daten werden nie veröffentlicht.", "ticket": "Ihre Referenznummer" },
-  "footer": { "tagline": "Edler Deutschakademie — vom Tor bis zum Gipfel.", "quick": "Schnellzugriff", "levelsTitle": "Niveaus", "contactTitle": "Kontakt", "rights": "Alle Rechte vorbehalten.", "made": "Mit Liebe in Teheran und online gemacht" }
+  "levels": {
+    "kicker": "Fünf Portale",
+    "title": "Fünf Türme, fünf Niveaus",
+    "sub": "Klicken Sie auf ein Portal, um den Weg dieses Niveaus zu sehen.",
+    "duration": "Kursdauer",
+    "monster": "Hüter dieses Turms",
+    "enter": "Die Grammatik dieses Niveaus ansehen"
+  },
+  "grammar": {
+    "kicker": "Grammatikbibliothek",
+    "title": "Grammatik von A1 bis C1",
+    "sub": "62 Themen mit persischen Erklärungen, drei dreisprachigen Beispielen, einer interaktiven Übung und einem Hinweis zu typischen Fehlern von Persischsprachigen.",
+    "search": "Themen suchen…",
+    "all": "Alle",
+    "example": "Beispiel",
+    "tip": "Hinweis für Persischsprachige",
+    "exercise": "Übung",
+    "check": "Antwort prüfen",
+    "correct": "Richtig!",
+    "wrong": "Nicht ganz; die richtige Antwort ist:",
+    "explain": "Erklärung",
+    "empty": "Keine Themen passen zu dieser Suche.",
+    "count": "Themen"
+  },
+  "osd": {
+    "kicker": "Prüfungsvorbereitung",
+    "title": "ÖSD: der Weg zum Zertifikat",
+    "sub": "Die österreichische Deutschprüfung, anerkannt in Österreich, Deutschland und der Schweiz — für die Hochschulzulassung und das Visum.",
+    "partsTitle": "Die vier Prüfungsteile",
+    "tipsTitle": "Fünf Grundsätze des Übens",
+    "levelsTitle": "Welches Niveau sollen Sie wählen?",
+    "parts": [
+      {
+        "name": "Lesen",
+        "fa": "Lesen",
+        "desc": "Drei Texte zu Alltags- und Amtsthemen; Multiple Choice, Zuordnung und Lückentext."
+      },
+      {
+        "name": "Hören",
+        "fa": "Hören",
+        "desc": "Dreizehn bis fünfzehn kurze und lange Aufnahmen, vom Ladengespräch bis zu Radionachrichten, teils zweimal gehört."
+      },
+      {
+        "name": "Schreiben",
+        "fa": "Schreiben",
+        "desc": "Zwei Texte: ein formeller oder informeller Brief und ein argumentativer Text, bewertet nach Aufgabenbewältigung, Kohärenz und Wortschatz."
+      },
+      {
+        "name": "Sprechen",
+        "fa": "Sprechen",
+        "desc": "Drei Teile: sich vorstellen, ein zweiteiliges Bildgespräch und Optionen abwägen. Ihr Gesprächspartner ist ein Prüfer."
+      }
+    ],
+    "tips": [
+      {
+        "title": "30 Minuten jeden Tag",
+        "text": "Dreißig Minuten täglich schlagen zwei Stunden am Wochenende; das Gehirn baut Sprache durch kurze Wiederholung."
+      },
+      {
+        "title": "Laut lesen",
+        "text": "Ohr und Mund müssen gemeinsam üben. Lautes Lesen trainiert Aussprache und Satzmelodie zugleich."
+      },
+      {
+        "title": "Schreiben, dann korrigieren",
+        "text": "Schreiben Sie jede Woche einen formellen Brief und prüfen Sie ihn nach den ÖSD-Kriterien: Aufgabe, Kohärenz, Wortschatz, Grammatik."
+      },
+      {
+        "title": "Probeexamen mit Zeit",
+        "text": "Üben Sie auch zu Hause mit der Uhr; Zeitmanagement ist im Lesen und Schreiben die halbe Punktzahl."
+      },
+      {
+        "title": "Mit einem Partner sprechen",
+        "text": "Ein fünfzehnminütiges Gespräch mit einem Mitlernenden hilft dem Sprechen mehr als eine Stunde Grammatik."
+      }
+    ],
+    "levelNote": "Deutsche Hochschulen verlangen meist B2 oder C1; für eine Ausbildung reicht B1."
+  },
+  "placement": {
+    "kicker": "Einstufung",
+    "title": "Adaptiver Einstufungstest",
+    "sub": "25 Fragen. Jede richtige Antwort hebt die nächste Frage ein wenig an — am Ende erhalten Sie Ihr Niveau und Ihren Weg.",
+    "start": "Test starten",
+    "progress": "Fortschritt",
+    "resultTitle": "Ihr vorgeschlagenes Niveau",
+    "resultSub": "Nach Ihren Antworten beginnen Sie hier:",
+    "correct": "Richtige Antwort",
+    "wrong": "Falsche Antwort",
+    "restart": "Test wiederholen",
+    "consult": "Kostenlose Beratung für Ihren Weg",
+    "levels": {
+      "A1": "Mit dem Alphabet beginnen",
+      "A2": "Ein solides Fundament",
+      "B1": "Selbstständig in der Sprache",
+      "B2": "Bereit für die Hochschule",
+      "C1": "Meisterschaft"
+    },
+    "advice": {
+      "A1": "Beginnen Sie mit dem A1-Kurs und der Grammatikbibliothek dieser Seite; täglich 20 Minuten Grammatik und 10 Minuten Hören.",
+      "A2": "Beginnen Sie A2 mit Fokus auf Perfekt, Dativ-/Akkusativpräpositionen und Nebensätze.",
+      "B1": "Konzentrieren Sie sich auf Konjunktiv II, Relativsätze und formelle Briefe; nächstes Ziel: ÖSD ZB1.",
+      "B2": "Nehmen Sie Passiv, Nominalisierung und akademisches Schreiben ernst; melden Sie sich für ÖSD ZB2 an.",
+      "C1": "Üben Sie Konjunktiv I und gehobenen Schreibstil; Sie sind bereit für ÖSD ZC1 und für Arbeit oder Studium in Deutschland."
+    }
+  },
+  "consult": {
+    "kicker": "Studienberatung",
+    "title": "Studium in Deutschland, von null bis zur Zulassung",
+    "sub": "Von der Wahl von Fach und Hochschule bis zu Dokumenten, Sprachprüfung, Uni-Assist und Visum — Schritt für Schritt, auf Persisch.",
+    "stepsTitle": "Sieben Schritte zur Zulassung",
+    "costTitle": "Ungefähre Kosten",
+    "costNote": "Die Zahlen sind Näherungswerte für das aktuelle Studienjahr und ändern sich. Für genaue Zahlen kontaktieren Sie uns.",
+    "univTitle": "Hochschulen und Wege",
+    "cta": "Kostenlose Beratung buchen",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Fach und Hochschule",
+        "text": "Wir vergleichen gleichwertige Studiengänge, Rankings, Städte und Lebenskosten und wählen drei realistische Optionen."
+      },
+      {
+        "n": "02",
+        "title": "Dokumentenprüfung",
+        "text": "Wir prüfen Zeugnisse und Abschlüsse gegen Anabin und Uni-Assist: beglaubigte Übersetzung, Vorprüfung und Gleichwertigkeit."
+      },
+      {
+        "n": "03",
+        "title": "Sprache und Zertifikat",
+        "text": "Wir legen Ihren Prüfungsweg fest: ÖSD, Goethe oder Telc — und wissen, welches Niveau jedes Programm verlangt und welche Fristen gelten."
+      },
+      {
+        "n": "04",
+        "title": "Bewerbung und Uni-Assist",
+        "text": "Wir erstellen Formulare, Motivationsschreiben und Dokumentenmappe und senden alles vor der Frist ab."
+      },
+      {
+        "n": "05",
+        "title": "Sperrkonto und Versicherung",
+        "text": "Sperrkonto, studentische Krankenversicherung und Semesterbeiträge — in der richtigen Reihenfolge und zur richtigen Zeit."
+      },
+      {
+        "n": "06",
+        "title": "Studentenvisum",
+        "text": "Wir bereiten Sie auf den Botschaftstermin vor, üben typische Fragen und ordnen Finanznachweise und Motivationsschreiben."
+      },
+      {
+        "n": "07",
+        "title": "Ankunft und Aufenthalt",
+        "text": "Immatrikulation, Anmeldung, Verlängerung der Aufenthaltserlaubnis und die ersten Tage in einer neuen Stadt — wir bleiben an Ihrer Seite."
+      }
+    ],
+    "costs": [
+      {
+        "label": "Studiengebühren öffentlicher Hochschulen",
+        "value": "0 bis 350 € pro Semester",
+        "note": "Außer Baden-Württemberg für Nicht-EU-Studierende"
+      },
+      {
+        "label": "Sperrkonto",
+        "value": "rund 12.000 € pro Jahr",
+        "note": "Jährlich angepasst; Bankbestätigung erforderlich"
+      },
+      {
+        "label": "Monatliche Lebenskosten",
+        "value": "900 bis 1.200 €",
+        "note": "Große Städte teurer; Wohnheime günstiger"
+      },
+      {
+        "label": "Studentische Krankenversicherung",
+        "value": "rund 130 € pro Monat",
+        "note": "Hängt vom Versicherer ab"
+      }
+    ],
+    "universities": [
+      {
+        "name": "TU München",
+        "city": "München",
+        "field": "Ingenieurwesen, Informatik",
+        "level": "B2 / DSH-2"
+      },
+      {
+        "name": "RWTH Aachen",
+        "city": "Aachen",
+        "field": "Maschinenbau, Elektrotechnik",
+        "level": "B2 / DSH-2"
+      },
+      {
+        "name": "Universität Heidelberg",
+        "city": "Heidelberg",
+        "field": "Medizin, Lebenswissenschaften",
+        "level": "C1 / DSH-2"
+      },
+      {
+        "name": "TU Berlin",
+        "city": "Berlin",
+        "field": "Architektur, Informatik",
+        "level": "B2 / DSH-2"
+      },
+      {
+        "name": "Universität Mannheim",
+        "city": "Mannheim",
+        "field": "Wirtschaft, Management",
+        "level": "C1"
+      },
+      {
+        "name": "Hochschule München",
+        "city": "München",
+        "field": "Angewandte Wissenschaften, Industrie",
+        "level": "B2"
+      }
+    ]
+  },
+  "teachers": {
+    "kicker": "Lehrkräfte",
+    "title": "Lernen Sie von denen, die den Weg gegangen sind",
+    "sub": "Jede Lehrkraft trägt eine Fahne; eine Farbe, zu der sie gehört.",
+    "role": "Deutschlehrkraft",
+    "exp": "Erfahrung",
+    "spec": "Schwerpunkt"
+  },
+  "testimonials": {
+    "kicker": "Lernergeschichten",
+    "title": "Sie sind durch das Tor gegangen",
+    "sub": "Ein paar echte Geschichten von Lernenden, die heute in Deutschland leben.",
+    "level": "Bestandenes Niveau"
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Alles, was Sie wissen müssen",
+    "sub": "Wenn Ihre Antwort hier nicht steht, fragen Sie im Kontaktbereich — wir antworten am selben Tag."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Notizen zum Lernen",
+    "sub": "Kurze Artikel über Sprache, Prüfungen und Studentenleben.",
+    "read": "Artikel lesen",
+    "minutes": "Min. Lesezeit"
+  },
+  "newsletter": {
+    "kicker": "Newsletter",
+    "title": "Ein Deutschtipp pro Woche",
+    "sub": "Jeden Freitag: eine kurze Übung, ein neues Wort und ein Prüfungstipp. Keine Werbung, kein Lärm.",
+    "placeholder": "Ihre E-Mail",
+    "cta": "Abonnieren",
+    "thanks": "Fertig! Die erste Ausgabe kommt diesen Freitag."
+  },
+  "contact": {
+    "kicker": "Kontakt",
+    "title": "Sprechen Sie mit uns",
+    "sub": "Telefon, WhatsApp oder das Formular — wie es Ihnen passt. Wir antworten innerhalb eines Arbeitstags.",
+    "callTitle": "Rufen Sie uns an",
+    "waTitle": "WhatsApp",
+    "waText": "Hallo! Ich schreibe über die Edler-Website und möchte mich nach Deutschkursen erkundigen.",
+    "formTitle": "Kontaktformular",
+    "name": "Vollständiger Name",
+    "email": "E-Mail",
+    "phone": "Telefonnummer",
+    "levelLabel": "Ihr aktuelles Niveau",
+    "levelLevels": {
+      "A1": "A1 — gerade begonnen",
+      "A2": "A2 — ich habe die Grundlagen",
+      "B1": "B1 — Mittelstufe",
+      "B2": "B2 — fortgeschritten",
+      "C1": "C1 — nahe der Meisterschaft",
+      "none": "Nicht sicher; ich möchte einen Einstufungstest"
+    },
+    "subject": "Betreff",
+    "message": "Ihre Nachricht",
+    "privacy": "Mit dem Absenden stimmen Sie zu, kontaktiert zu werden. Ihre Daten werden nie veröffentlicht.",
+    "ticket": "Ihre Referenznummer"
+  },
+  "footer": {
+    "tagline": "Edler Deutschakademie — vom Tor bis zum Gipfel.",
+    "quick": "Schnellzugriff",
+    "levelsTitle": "Niveaus",
+    "contactTitle": "Kontakt",
+    "rights": "Alle Rechte vorbehalten.",
+    "made": "Mit Liebe in Teheran und online gemacht"
+  }
 }

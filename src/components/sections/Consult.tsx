@@ -3,7 +3,7 @@ import SectionHead from '../ui/SectionHead';
 import Reveal from '../ui/Reveal';
 import { APPLICATION_DOCUMENTS, APPLICATION_TIMELINE, STUDY_PATHS, MONEY_FACTS, type Tri } from '../../data/consult';
 import { pickLang } from '../../lib/format';
-import { scrollToId } from '../../hooks/useLenis';
+import { goTo } from '../../hooks/useRoute';
 
 const L = {
   docs: { fa: 'مدارک مورد نیاز', en: 'Required documents', de: 'Erforderliche Unterlagen' },
@@ -36,7 +36,7 @@ export default function Consult() {
           ))}
           <Reveal delay={steps.length * 0.04} className="panel flex flex-col justify-between gap-4 border-flag-red/40 p-6">
             <p className="text-sm leading-7 text-[color:var(--muted)]">{t('consult.costNote')}</p>
-            <button onClick={() => scrollToId('contact')} className="rounded-full bg-flag-red px-5 py-3 text-sm font-semibold text-white transition hover:opacity-90">
+            <button onClick={() => goTo('contact')} className="rounded-full bg-flag-red px-5 py-3 text-sm font-semibold text-white transition hover:opacity-90">
               {t('consult.cta')}
             </button>
           </Reveal>

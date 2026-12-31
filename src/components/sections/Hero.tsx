@@ -1,6 +1,6 @@
 import { lazy, Suspense, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
-import { scrollToId } from '../../hooks/useLenis';
+import { goTo } from '../../hooks/useRoute';
 import { useSound } from '../../hooks/useSound';
 
 const HeroScene = lazy(() => import('../three/HeroScene'));
@@ -34,14 +34,14 @@ export default function Hero() {
           <button
             type="button"
             className="btn-primary w-full sm:w-auto"
-            onClick={() => { ping(720, 0.16); scrollToId('placement'); }}
+            onClick={() => { ping(720, 0.16); goTo('placement'); }}
           >
             {t('hero.ctaA')}
           </button>
           <button
             type="button"
             className="btn-gold w-full sm:w-auto"
-            onClick={() => { ping(520, 0.16); scrollToId('levels'); }}
+            onClick={() => { ping(520, 0.16); goTo('levels'); }}
           >
             {t('hero.ctaB')}
           </button>
@@ -50,7 +50,7 @@ export default function Hero() {
 
       <button
         type="button"
-        onClick={() => scrollToId('story')}
+        onClick={() => goTo('story')}
         aria-label={t('hero.scroll')}
         className="absolute bottom-7 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-[11px] tracking-widest text-[#e7d5bc]/70 transition hover:text-gold-400"
       >
