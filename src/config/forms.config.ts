@@ -3,7 +3,7 @@
 // راهنما: README → بخش «Web3Forms»
 // ─────────────────────────────────────────────────────────────
 export const FORMS = {
-  accessKey: 'secret-94aa2b08',
+  accessKey: 'c9630a25-fef5-475f-8ba1-75360aeffece',
   endpoint: 'https://api.web3forms.com/submit',
 } as const;
 

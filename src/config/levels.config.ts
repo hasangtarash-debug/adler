@@ -20,7 +20,7 @@ export interface LevelDef {
 
 export const LEVELS: LevelDef[] = [
   {
-    id: 'A1', tower: 'برج آب', color: '#06B6D4', glow: '#67E8F9', monster: 'slime',
+    id: 'A1', tower: 'برج آب', color: '#B0784B', glow: '#F8DEB8', monster: 'slime',
     monsterName: { fa: 'لغزش‌زده‌ی الفبا', en: 'Slime of the Alphabet', de: 'Alphabet-Schleim' },
     title: { fa: 'پایه — نخستین گام', en: 'Foundation — The First Step', de: 'Grundlagen — Der erste Schritt' },
     desc: {
@@ -31,7 +31,7 @@ export const LEVELS: LevelDef[] = [
     duration: '۶ هفته', position: [-13, 0, -8], portal: 0,
   },
   {
-    id: 'A2', tower: 'برج مس', color: '#F97316', glow: '#FDBA74', monster: 'ogre',
+    id: 'A2', tower: 'برج مس', color: '#C0562A', glow: '#E8A46B', monster: 'ogre',
     monsterName: { fa: 'دیو گذشته‌ی نقلی', en: 'Ogre of the Perfekt', de: 'Perfekt-Oger' },
     title: { fa: 'پایه‌ی قوی', en: 'A Solid Foundation', de: 'Ein starkes Fundament' },
     desc: {
@@ -42,7 +42,7 @@ export const LEVELS: LevelDef[] = [
     duration: '۸ هفته', position: [-7, 0, -10], portal: 1,
   },
   {
-    id: 'B1', tower: 'برج آهن', color: '#8B5CF6', glow: '#C4B5FD', monster: 'troll',
+    id: 'B1', tower: 'برج آهن', color: '#9C8F7E', glow: '#D8CDBB', monster: 'troll',
     monsterName: { fa: 'ترول موصولی', en: 'Troll of the Relative Clauses', de: 'Relativsatz-Troll' },
     title: { fa: 'متوسط — استقلال', en: 'Intermediate — Independence', de: 'Mittelstufe — Selbstständigkeit' },
     desc: {
@@ -53,7 +53,7 @@ export const LEVELS: LevelDef[] = [
     duration: '۱۰ هفته', position: [7, 0, -10], portal: 2,
   },
   {
-    id: 'B2', tower: 'برج طلا', color: '#D4AF37', glow: '#F4E5A1', monster: 'armored',
+    id: 'B2', tower: 'برج طلا', color: '#F3CE1B', glow: '#FCDFBE', monster: 'armored',
     monsterName: { fa: 'هیولای زره‌پوش', en: 'The Armored Beast', de: 'Die gepanzerte Bestie' },
     title: { fa: 'پیشرفته — تسلط آکادمیک', en: 'Advanced — Academic Command', de: 'Fortgeschritten — Akademische Sicherheit' },
     desc: {
@@ -64,7 +64,7 @@ export const LEVELS: LevelDef[] = [
     duration: '۱۰ هفته', position: [13, 0, -8], portal: 3,
   },
   {
-    id: 'C1', tower: 'برج اژدها', color: '#DB2777', glow: '#F9A8D4', monster: 'dragon',
+    id: 'C1', tower: 'برج اژدها', color: '#D22E15', glow: '#F08A6B', monster: 'dragon',
     monsterName: { fa: 'اژدهای Konjunktiv I', en: 'Dragon of Konjunktiv I', de: 'Konjunktiv-I-Drache' },
     title: { fa: 'تسلط — قله‌ی قلعه', en: 'Mastery — The Summit', de: 'Meisterschaft — Der Gipfel' },
     desc: {

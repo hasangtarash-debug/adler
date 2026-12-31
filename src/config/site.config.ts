@@ -18,7 +18,7 @@ export const SITE = {
   addressEn: 'Tehran — online across Iran and the world',
   addressDe: 'Teheran — online weltweit und im Iran',
   telegram: '',
-  url: 'https://example.github.io/edler/',
+  url: 'https://hasangtarash-debug.github.io/edler/',
 } as const;
 
 export const telHref = (n: string) => `tel:+98${n.replace(/^0/, '')}`;

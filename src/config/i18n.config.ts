@@ -37,6 +37,6 @@ i18n.use(initReactI18next).init({
 });
 
 applyDocumentLang(i18n.language as LangCode);
-i18n.on('languageChanged', (l) => applyDocumentLang(l as LangCode));
+i18n.on('languageChanged', (l: string) => applyDocumentLang(l as LangCode));
 
 export default i18n;

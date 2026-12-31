@@ -1,0 +1,45 @@
+// ─────────────────────────────────────────────────────────────
+// مشاوره‌ی تحصیل در آلمان: مدارک، زمان‌بندی، نکات مالیاتی/بیمه‌ای و مسیرها.
+// (مراحل اصلی در فایل‌های ترجمه، فضای consult.steps آمده‌اند.)
+// ─────────────────────────────────────────────────────────────
+
+export interface Tri { fa: string; en: string; de: string }
+
+export interface DocumentItem { id: string; title: Tri; note: Tri; required: boolean }
+
+export const APPLICATION_DOCUMENTS: DocumentItem[] = [
+  { id: 'd-diploma', required: true, title: { fa: 'دیپلم و ریزنمرات', en: 'High-school diploma and transcripts', de: 'Abitur/Diplom und Zeugnisse' }, note: { fa: 'ترجمه‌ی رسمی به آلمانی یا انگلیسی و تأیید سفارت/دارالترجمه.', en: 'Official German or English translation, certified.', de: 'Beglaubigte Übersetzung ins Deutsche oder Englische.' } },
+  { id: 'd-univ', required: false, title: { fa: 'مدرک و ریزنمرات دانشگاه', en: 'University certificate and transcript', de: 'Hochschulzeugnis und Transcript' }, note: { fa: 'برای کارشناسی ارشد یا تغییر رشته؛ ارزیابی Uni-Assist.', en: 'For a master’s or a change of field; Uni-Assist evaluation.', de: 'Für Master oder Fachwechsel; Uni-Assist-Bewertung.' } },
+  { id: 'd-lang', required: true, title: { fa: 'مدرک زبان', en: 'Language certificate', de: 'Sprachzertifikat' }, note: { fa: 'ÖSD، Goethe، Telc یا DSH — سطح بر اساس رشته.', en: 'ÖSD, Goethe, Telc or DSH — level depends on the programme.', de: 'ÖSD, Goethe, Telc oder DSH — Niveau je nach Studiengang.' } },
+  { id: 'd-cv', required: true, title: { fa: 'رزومه به سبک آلمانی', en: 'CV in German style', de: 'Lebenslauf nach deutschem Muster' }, note: { fa: 'بدون عکس و بدون تاریخ تولد؛ مقطع‌بندی زمانی و بی‌فاصله.', en: 'No photo, no date of birth; chronological and without gaps.', de: 'Ohne Foto und Geburtsdatum; tabellarisch und lückenlos.' } },
+  { id: 'd-mot', required: true, title: { fa: 'انگیزه‌نامه (Motivationsschreiben)', en: 'Letter of motivation', de: 'Motivationsschreiben' }, note: { fa: 'حداکثر یک صفحه: چرا این رشته، چرا این دانشگاه، چرا آلمان.', en: 'One page at most: why this field, why this university, why Germany.', de: 'Höchstens eine Seite: warum dieses Fach, diese Hochschule, dieses Land.' } },
+  { id: 'd-pass', required: true, title: { fa: 'کپی پاسپورت', en: 'Passport copy', de: 'Passkopie' }, note: { fa: 'صفحات داده‌ها؛ اعتبار حداقل ۱۲ ماه از زمان ورود.', en: 'Data pages; valid for at least 12 months from entry.', de: 'Datenseiten; mindestens 12 Monate ab Einreise gültig.' } },
+  { id: 'd-photo', required: false, title: { fa: 'عکس بیومتریک', en: 'Biometric photo', de: 'Biometrisches Foto' }, note: { fa: 'برای فرم‌های اپلای و درخواست ویزا.', en: 'For application forms and the visa request.', de: 'Für Bewerbungsbögen und den Visumantrag.' } },
+  { id: 'd-bank', required: true, title: { fa: 'گواهی Sperrkonto', en: 'Blocked-account certificate', de: 'Sperrkonto-Bestätigung' }, note: { fa: 'مبلغ سالانه‌ی اعلامی؛ نام دانشجو و مبلغ باید در گواهی بیاید.', en: 'The stated yearly amount; the certificate must name the student.', de: 'Der jährliche Richtwert; die Bestätigung muss auf den Namen des Studierenden lauten.' } },
+];
+
+export interface TimelineItem { month: string; title: Tri; text: Tri }
+
+export const APPLICATION_TIMELINE: TimelineItem[] = [
+  { month: '۱۲ ماه قبل', title: { fa: 'شروع زبان', en: 'Start the language', de: 'Sprache beginnen' }, text: { fa: 'سطح فعلی را بسنجید و هدف زبانی را با رشته‌ی هدف هم‌تراز کنید (معمولاً B2 یا C1).', en: 'Test your current level and align the language goal with your target programme (usually B2 or C1).', de: 'Niveau feststellen und das Sprachziel am Wunschstudiengang ausrichten (meist B2 oder C1).' } },
+  { month: '۹ ماه قبل', title: { fa: 'انتخاب رشته و دانشگاه', en: 'Choose field and university', de: 'Fach und Hochschule wählen' }, text: { fa: 'پنج گزینه را با هم مقایسه کنید: برنامه‌ی درسی، شرط زبان، شهر و هزینه‌ها.', en: 'Compare five options: curriculum, language requirement, city, costs.', de: 'Fünf Optionen vergleichen: Studienplan, Sprachniveau, Stadt, Kosten.' } },
+  { month: '۶ ماه قبل', title: { fa: 'مدارک', en: 'Documents', de: 'Unterlagen' }, text: { fa: 'ترجمه‌ی رسمی، تأییدیه‌ها و بررسی معادل‌سازی دانشنامه.', en: 'Certified translations, attestations and a degree-equivalence check.', de: 'Beglaubigte Übersetzungen, Beglaubigungen und Gleichwertigkeitsprüfung.' } },
+  { month: '۴ ماه قبل', title: { fa: 'اپلای Uni-Assist', en: 'Uni-Assist application', de: 'Bewerbung über Uni-Assist' }, text: { fa: 'ثبت‌نام، بارگذاری مدارک و پرداخت هزینه؛ زودتر از مهلت، چون بررسی زمان می‌برد.', en: 'Register, upload documents, pay the fee; do it before the deadline because review takes time.', de: 'Registrieren, Unterlagen hochladen, Gebühr zahlen; frühzeitig, denn die Prüfung dauert.' } },
+  { month: '۲ ماه قبل', title: { fa: 'پذیرش و Sperrkonto', en: 'Admission and blocked account', de: 'Zulassung und Sperrkonto' }, text: { fa: 'پس از دریافت پذیرش، حساب مسدود و بیمه‌ی دانشجویی را باز کنید.', en: 'After admission, open the blocked account and set up student insurance.', de: 'Nach der Zulassung Sperrkonto eröffnen und die Studierendenversicherung abschließen.' } },
+  { month: '۱ ماه قبل', title: { fa: 'وقت سفارت و ویزا', en: 'Embassy appointment and visa', de: 'Botschaftstermin und Visum' }, text: { fa: 'فرم درخواست، عکس، مدارک مالی و انگیزه‌نامه؛ تمرین پرسش‌های رایج.', en: 'Application form, photo, financial documents, motivation letter; rehearse typical questions.', de: 'Antragsformular, Foto, Finanznachweise, Motivation; typische Fragen üben.' } },
+];
+
+export const STUDY_PATHS: { id: string; title: Tri; desc: Tri; note: Tri }[] = [
+  { id: 'p-direct', title: { fa: 'ورود مستقیم به دانشگاه', en: 'Direct university entry', de: 'Direkter Hochschulzugang' }, desc: { fa: 'با دیپلم و معدل کافی و مدرک زبان B2/C1؛ مناسب کسانی که دیپلم ۱۲ ساله با معدل بالا دارند.', en: 'With a sufficient diploma, GPA and a B2/C1 certificate; for those with a strong 12-year diploma.', de: 'Mit ausreichendem Abschluss, Notenschnitt und B2/C1; für starke 12-jährige Abschlüsse.' }, note: { fa: 'بیشتر رشته‌ها به‌صورت مستقیم و از طریق Uni-Assist اپلای می‌شوند.', en: 'Most programmes are applied to directly through Uni-Assist.', de: 'Die meisten Studiengänge werden direkt über Uni-Assist beantragt.' } },
+  { id: 'p-studienkolleg', title: { fa: 'Studienkolleg + آزمون Feststellungsprüfung', en: 'Studienkolleg + Feststellungsprüfung', de: 'Studienkolleg + Feststellungsprüfung' }, desc: { fa: 'یک سال آماده‌سازی زبان و دروس تخصصی، سپس آزمون ورودی دانشگاه.', en: 'One year of language and subject preparation, then the university entrance exam.', de: 'Ein Jahr sprachliche und fachliche Vorbereitung, dann die Hochschulzugangsprüfung.' }, note: { fa: 'برای دیپلم‌های غیرمعادل یا تغییر رشته؛ دریافت پذیرش رقابتی است.', en: 'For non-equivalent diplomas or a field change; admission is competitive.', de: 'Für nicht gleichwertige Abschlüsse oder Fachwechsel; die Zulassung ist kompetitiv.' } },
+  { id: 'p-master', title: { fa: 'کارشناسی ارشد مستقیم', en: 'Direct master’s', de: 'Direkter Master' }, desc: { fa: 'با مدرک کارشناسی مرتبط و مدرک زبان؛ بعضی برنامه‌ها انگلیسی‌زبان هستند.', en: 'With a relevant bachelor’s and a language certificate; some programmes are in English.', de: 'Mit passendem Bachelor und Sprachzertifikat; manche Programme sind englischsprachig.' }, note: { fa: 'انگیزه‌نامه و ریزنمرات در این مسیر وزن بیشتری دارند.', en: 'The motivation letter and transcripts weigh more on this path.', de: 'Motivationsschreiben und Noten zählen auf diesem Weg mehr.' } },
+  { id: 'p-ausbildung', title: { fa: 'Ausbildung (کارآموزی حرفه‌ای)', en: 'Ausbildung (vocational training)', de: 'Ausbildung' }, desc: { fa: '۲ تا ۳ سال کارآموزی با حقوق ماهانه؛ نیاز به مدرک زبان B1 و قرارداد با کارفرما.', en: 'Two to three years of paid vocational training; needs B1 and an employer contract.', de: 'Zwei bis drei Jahre bezahlte Ausbildung; erfordert B1 und einen Ausbildungsvertrag.' }, note: { fa: 'مسیر سریع‌تر برای ورود به بازار کار؛ بعضی رشته‌ها مدرک دیپلم مرتبط می‌خواهند.', en: 'A faster route into the job market; some fields require a relevant school certificate.', de: 'Schnellerer Weg in den Arbeitsmarkt; manche Berufe verlangen einen passenden Schulabschluss.' } },
+];
+
+export const MONEY_FACTS: { label: Tri; value: string }[] = [
+  { label: { fa: 'هزینه‌ی اپلای Uni-Assist (اولین درخواست)', en: 'Uni-Assist fee (first application)', de: 'Uni-Assist-Gebühr (Erstantrag)' }, value: '75 €' },
+  { label: { fa: 'هر درخواست اضافه', en: 'Each additional application', de: 'Jeder weitere Antrag' }, value: '30 €' },
+  { label: { fa: 'بلیت ترم (Semesterticket) در شهرهای بزرگ', en: 'Semester ticket in big cities', de: 'Semesterticket in Großstädten' }, value: '≈ 200–400 €' },
+  { label: { fa: 'اجاره‌ی اتاق دانشجویی (WG)', en: 'Student room (shared flat)', de: 'WG-Zimmer' }, value: '300–600 € / ماه' },
+  { label: { fa: 'کار دانشجویی مجاز', en: 'Permitted student work', de: 'Erlaubte Studentenarbeit' }, value: '۱۲۰ روز کامل یا ۲۴۰ نیم‌روز در سال' },
+];
