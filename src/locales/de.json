@@ -311,7 +311,8 @@
     "sub": "Jede Lehrkraft trägt eine Fahne; eine Farbe, zu der sie gehört.",
     "role": "Deutschlehrkraft",
     "exp": "Erfahrung",
-    "spec": "Schwerpunkt"
+    "spec": "Schwerpunkt",
+    "cta": "Buchen Sie eine kostenlose Probestunde und Einstufung bei Ihrer Lehrkraft."
   },
   "testimonials": {
     "kicker": "Lernergeschichten",
@@ -370,6 +371,6 @@
     "levelsTitle": "Niveaus",
     "contactTitle": "Kontakt",
     "rights": "Alle Rechte vorbehalten.",
-    "made": "Mit Liebe in Teheran und online gemacht"
+    "made": "In Teheran gemacht — für persischsprachige Menschen weltweit"
   }
 }

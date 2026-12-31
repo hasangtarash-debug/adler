@@ -73,7 +73,7 @@ export default function Osd() {
                 <div key={i}>
                   <div className="flex items-center justify-between text-sm">
                     <span className="font-semibold">{pickLang(c.title, lang)}</span>
-                    <span className="text-gold-500">{Math.round(c.weight * 100)}٪</span>
+                    <span className="text-gold-500">{Math.round(c.weight * 100)}%</span>
                   </div>
                   <p className="text-xs text-[color:var(--muted)]">{pickLang(c.desc, lang)}</p>
                   <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-[color:var(--line)]">

@@ -78,8 +78,10 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     'در جمله‌ی شرطیِ بدون wenn، فعل صرف‌شده در آغاز می‌آید.', 'In a conditional without wenn, the conjugated verb comes first.', 'In einer Bedingung ohne wenn steht das konjugierte Verb am Anfang.'),
   q('p-c1-3', 'C1', 'Die Maßnahme ist ___ erhebliche Bedenken gestoßen.', ['auf', 'in', 'an', 'bei'], 0,
     'کالوکیشن: auf Bedenken stoßen.', 'Collocation: auf Bedenken stoßen.', 'Kollokation: auf Bedenken stoßen.'),
-  q('p-c1-4', 'C1', 'Das Ergebnis lässt ___ viele Fragen offen.', ['zu', 'an', 'auf', 'mit'], 0,
-    'فعل lassen در ساختار «lässt zu wünschen übrig / lässt viele Fragen offen» با zu می‌آید؛ این یک کالوکیشن است.', 'In the fixed pattern „lässt viele Fragen offen“ the particle zu belongs to lassen + Infinitiv structures; learn it as a collocation.', 'In „lässt viele Fragen offen“ gehört zu zur Struktur lassen + Infinitiv; lernen Sie es als Kollokation.'),
+  q('p-c1-4', 'C1', 'Das Ergebnis lässt viele Fragen ___ .', ['offen', 'zu', 'an', 'auf'], 0,
+    'کالوکیشن: etwas offen lassen یعنی چیزی را بی‌پاسخ گذاشتن؛ «viele Fragen offen lassen».',
+    'Collocation: etwas offen lassen — to leave many questions unanswered.',
+    'Kollokation: etwas offen lassen — viele Fragen bleiben unbeantwortet.'),
   q('p-c1-5', 'C1', 'Es handelt sich ___ ein grundlegendes Problem.', ['um', 'über', 'von', 'an'], 0,
     'sich handeln um = «به‌موردِ چیزی بودن».', 'sich handeln um = “to be about something”.', 'sich handeln um = „etwas betrifft etwas“.'),
 ];

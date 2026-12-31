@@ -70,11 +70,12 @@ export default function Placement() {
   }
 
   const result: LevelId = useMemo(() => {
+    let level: LevelId = 'A1';
     for (const l of ORDER) {
       const s = perLevel[l];
-      if (s && s.total >= 3 && s.ok / s.total >= 0.6) return l;
+      if (s && s.total >= 1 && s.ok / s.total >= 0.6) level = l;
     }
-    return 'A1';
+    return level;
   }, [perLevel]);
 
   const progress = Math.round((asked.length / TOTAL) * 100);

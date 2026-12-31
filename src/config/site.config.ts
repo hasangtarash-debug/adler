@@ -4,7 +4,7 @@
 export const SITE = {
   name: 'Edler',
   nameFa: 'ادلر',
-  sloganFa: 'سفر از دروازه تا قله — تسخیر زبان آلمان',
+  sloganFa: 'سفر از دروازه تا قله — تسلط بر زبان آلمانی',
   sloganEn: 'From the gate to the summit — conquer the German language',
   sloganDe: 'Vom Tor bis zum Gipfel — erobere die deutsche Sprache',
   phones: [

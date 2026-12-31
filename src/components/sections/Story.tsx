@@ -1,34 +1,43 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import Reveal from '../ui/Reveal';
-import { faDigits } from '../../lib/format';
+
+type Act = { n: string; title: string; text: string };
 
 export default function Story() {
   const { t } = useTranslation();
-  const acts = t('story.acts', { returnObjects: true }) as { n: string; title: string; text: string }[];
-  return (
-    <section id="story" className="relative overflow-hidden bg-[var(--bg)] py-28 sm:py-36">
-      <div className="pointer-events-none absolute -start-32 top-20 h-72 w-72 rounded-full bg-flag-red/10 blur-3xl" />
-      <div className="container-x relative">
-        <div className="mb-14 max-w-2xl">
-          <Reveal>
-            <p className="eyebrow">{t('story.kicker')}</p>
-            <h2 className="display mt-3 text-3xl font-black leading-tight sm:text-5xl">{t('story.title')}</h2>
-            <p className="mt-4 text-[var(--muted)] sm:text-lg">{t('story.sub')}</p>
-          </Reveal>
-        </div>
+  const acts = t('story.acts', { returnObjects: true }) as Act[];
+  const [open, setOpen] = useState<number>(0);
 
-        <div className="relative grid gap-6 md:grid-cols-2">
-          {acts.map((a, i) => (
-            <Reveal key={a.n} delay={(i % 2) * 0.08} className={i % 3 === 0 ? 'md:col-span-2' : ''}>
-              <article className="panel group relative h-full overflow-hidden p-7 transition-colors hover:border-gold-500/40 sm:p-9">
-                <span className="kicker-num absolute end-6 top-5 text-4xl opacity-25 transition group-hover:opacity-60 sm:text-5xl">{faDigits(a.n)}</span>
-                <div className="mb-4 h-1 w-10 bg-gradient-to-r from-flag-red to-gold-500" />
-                <h3 className="display relative text-xl font-bold sm:text-2xl">{a.title}</h3>
-                <p className="mt-3 max-w-2xl text-sm leading-8 text-[var(--muted)] sm:text-base">{a.text}</p>
-              </article>
-            </Reveal>
-          ))}
-        </div>
+  return (
+    <section id="story" className="relative mx-auto max-w-6xl px-6 py-24">
+      <p className="eyebrow text-gold-500">{t('story.kicker')}</p>
+      <h2 className="display mt-3 text-3xl md:text-5xl">{t('story.title')}</h2>
+      <p className="mt-4 max-w-2xl text-[color:var(--muted)]">{t('story.sub')}</p>
+
+      <div className="mt-12 space-y-4">
+        {acts.map((a, i) => {
+          const isOpen = open === i;
+          return (
+            <article key={i} className={`panel overflow-hidden transition-all ${isOpen ? 'ring-1 ring-gold-500/50' : ''}`}>
+              <button
+                onClick={() => setOpen(isOpen ? -1 : i)}
+                aria-expanded={isOpen}
+                className="flex w-full items-center gap-5 p-6 text-start md:p-8"
+              >
+                <span className="kicker-num grid h-14 w-14 shrink-0 place-items-center rounded-full border border-gold-500/50 text-lg text-gold-500">
+                  {a.n}
+                </span>
+                <span className="display flex-1 text-xl md:text-3xl">{a.title}</span>
+                <span className={`text-2xl text-gold-500 transition-transform ${isOpen ? 'rotate-45' : ''}`}>+</span>
+              </button>
+              {isOpen && (
+                <div className="border-t border-[color:var(--card-line)] px-6 pb-8 pt-5 md:px-8 md:ps-28">
+                  <p className="text-lg leading-9 text-[color:var(--muted)]">{a.text}</p>
+                </div>
+              )}
+            </article>
+          );
+        })}
       </div>
     </section>
   );

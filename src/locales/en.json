@@ -311,7 +311,8 @@
     "sub": "Every teacher carries a flag; a colour they belong to.",
     "role": "German language teacher",
     "exp": "Experience",
-    "spec": "Speciality"
+    "spec": "Speciality",
+    "cta": "Book a free trial lesson and level check with your teacher."
   },
   "testimonials": {
     "kicker": "Student stories",
@@ -370,6 +371,6 @@
     "levelsTitle": "Levels",
     "contactTitle": "Contact",
     "rights": "All rights reserved.",
-    "made": "Made with love in Tehran and online"
+    "made": "Made in Tehran — for Persian speakers worldwide"
   }
 }

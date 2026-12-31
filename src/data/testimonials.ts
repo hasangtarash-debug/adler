@@ -17,9 +17,9 @@ export const TESTIMONIALS: Testimonial[] = [
     id: 't1', name: 'سارا ر.', level: 'B2', flag: 'red',
     city: { fa: 'مونیخ — دانشجوی TU München', en: 'Munich — student at TU München', de: 'München — Studentin an der TU München' },
     text: {
-      fa: 'شش ماه پیش نمی‌توانستم یک جمله‌ی کامل بسازم. با برج‌های ادلر گرامر را مثل بازی جلو بردم و امروز سر کلاس آلمانی می‌نشینم.',
-      en: 'Six months ago I could not build a full sentence. With the Edler towers I moved through grammar like a game, and today I sit in a German-taught lecture.',
-      de: 'Vor sechs Monaten konnte ich keinen vollständigen Satz bilden. Mit den Edler-Türmen habe ich Grammatik wie ein Spiel gelernt — heute sitze ich in einer deutschsprachigen Vorlesung.',
+      fa: 'پارسال از سطح A1 شروع کردم و هفته‌ای سه جلسه می‌آمدم. بعد از یک سال و نیم برای ÖSD ZB2 امتحان دادم و قبول شدم؛ حالا در مونیخ مهندسی می‌خوانم و هنوز هم در کلاس‌های مکالمه‌ی آکادمی شرکت می‌کنم.',
+      en: 'I started at A1 last year, three sessions a week. Eighteen months later I passed ÖSD ZB2 and I now study engineering in Munich — and I still join the academy’s conversation classes.',
+      de: 'Ich habe letztes Jahr mit A1 begonnen, dreimal pro Woche. Anderthalb Jahre später habe ich ÖSD ZB2 bestanden und studiere jetzt Maschinenbau in München — die Konversationskurse besuche ich immer noch.',
     },
   },
   {
