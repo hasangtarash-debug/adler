@@ -11,7 +11,7 @@ export const LANGS = [
 ] as const;
 
 export type LangCode = (typeof LANGS)[number]['code'];
-export const STORAGE_KEY = 'edler.lang';
+export const STORAGE_KEY = 'adler.lang';
 
 export function detectLang(): LangCode {
   try {

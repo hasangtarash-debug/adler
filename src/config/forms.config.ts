@@ -17,8 +17,8 @@ export async function submitToWeb3Forms(payload: FormPayload): Promise<{ ok: boo
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
         access_key: FORMS.accessKey,
-        from_name: 'Edler Academy',
-        subject: `Edler — ${payload.subject ?? 'New submission'}`,
+        from_name: 'Adler Academy',
+        subject: `Adler — ${payload.subject ?? 'New submission'}`,
         ...payload,
       }),
     });

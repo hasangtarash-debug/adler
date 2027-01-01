@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Edler | Deutschakademie",
-    "desc": "Edler Akademie — Deutsch von A1 bis C1 auf Persisch lernen, die ÖSD-Prüfung vorbereiten und echte Beratung für das Studium in Deutschland erhalten. Live und online."
+    "title": "Adler | Deutschakademie",
+    "desc": "Adler Akademie — Deutsch von A1 bis C1 auf Persisch lernen, die ÖSD-Prüfung vorbereiten und echte Beratung für das Studium in Deutschland erhalten. Live und online."
   },
   "nav": {
     "levels": "Niveaus",
@@ -44,7 +44,7 @@
     "score": "Punkte"
   },
   "hero": {
-    "kicker": "Edler Deutschakademie",
+    "kicker": "Adler Deutschakademie",
     "titleA": "Vom Tor zum Gipfel",
     "titleB": "Erobere die deutsche Sprache",
     "sub": "Sieben Kurse, fünf Niveaus, eine Reise. Vom Alphabet bis C1 — mit Grammatik-Monstern, simulierten ÖSD-Prüfungen und Live-Konversationskursen.",
@@ -89,7 +89,7 @@
       },
       {
         "n": "07",
-        "title": "Der Gipfel Edler",
+        "title": "Der Gipfel Adler",
         "text": "Hissen Sie die Fahne. Sie sind kein Lernender mehr; Sie sind ein Sprachbenutzer. Deutschland ist für Sie kein Land mehr — es ist ein Zuhause."
       }
     ]
@@ -241,7 +241,7 @@
     "sub": "Telefon, WhatsApp oder das Formular — wie es Ihnen passt. Wir antworten innerhalb eines Arbeitstags.",
     "callTitle": "Rufen Sie uns an",
     "waTitle": "WhatsApp",
-    "waText": "Hallo! Ich schreibe über die Edler-Website und möchte mich nach Deutschkursen erkundigen.",
+    "waText": "Hallo! Ich schreibe über die Adler-Website und möchte mich nach Deutschkursen erkundigen.",
     "formTitle": "Kontaktformular",
     "name": "Vollständiger Name",
     "email": "E-Mail",
@@ -261,7 +261,7 @@
     "ticket": "Ihre Referenznummer"
   },
   "footer": {
-    "tagline": "Edler Deutschakademie — vom Tor bis zum Gipfel.",
+    "tagline": "Adler Deutschakademie — vom Tor bis zum Gipfel.",
     "quick": "Schnellzugriff",
     "levelsTitle": "Niveaus",
     "contactTitle": "Kontakt",
@@ -269,7 +269,7 @@
     "made": "In Teheran gemacht — für persischsprachige Menschen weltweit"
   },
   "enroll": {
-    "kicker": "Anmeldung an der Edler Akademie",
+    "kicker": "Anmeldung an der Adler Akademie",
     "title": "Reservieren Sie noch heute Ihren Platz",
     "sub": "Gebühren, Bücher, Kartennummer und Stundenplan auf einer Seite. Füllen Sie das Formular aus, wir melden uns schnellstmöglich bei Ihnen.",
     "ctaForm": "Anmeldeformular",
@@ -296,7 +296,7 @@
     "slotEveningDesc": "90-minütige Sitzungen jeden zweiten Tag von 18:00 bis 22:00 (Sa/Mo/Mi oder So/Di/Do).",
     "slotAfternoon": "Konversationskurse am Nachmittag",
     "slotAfternoonDesc": "Offene Konversationsgruppen von 14:00 bis 18:00 zum Sprechen, für Fragen und Grammatikvertiefung.",
-    "waText": "Hallo, ich habe eine Frage zur Anmeldung für einen Deutschkurs bei Edler.",
+    "waText": "Hallo, ich habe eine Frage zur Anmeldung für einen Deutschkurs bei Adler.",
     "formKicker": "Anmeldung",
     "formTitle": "Anmeldeformular",
     "formSub": "Füllen Sie die Angaben aus, wir melden uns schnellstmöglich.",

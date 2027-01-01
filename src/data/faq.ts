@@ -22,7 +22,7 @@ export const FAQ: { q: Tri; a: Tri }[] = [
   },
   {
     q: { fa: 'آیا مدرک پایان دوره داده می‌شود؟', en: 'Do I get a certificate at the end?', de: 'Erhalte ich am Ende ein Zertifikat?' },
-    a: { fa: 'بله، پس از پایان هر برج یک گواهی پایان دوره‌ی ادلر با ذکر سطح CEFR دریافت می‌کنید. برای گواهی رسمی، شما را برای آزمون ÖSD آماده می‌کنیم.', en: 'Yes — at the end of each tower you receive an Edler course certificate stating your CEFR level. For an official certificate we prepare you for the ÖSD exam.', de: 'Ja — am Ende jedes Turms erhalten Sie ein Edler-Kurszertifikat mit Angabe des CEFR-Niveaus. Für ein offizielles Zertifikat bereiten wir Sie auf die ÖSD-Prüfung vor.' },
+    a: { fa: 'بله، پس از پایان هر برج یک گواهی پایان دوره‌ی ادلر با ذکر سطح CEFR دریافت می‌کنید. برای گواهی رسمی، شما را برای آزمون ÖSD آماده می‌کنیم.', en: 'Yes — at the end of each tower you receive an Adler course certificate stating your CEFR level. For an official certificate we prepare you for the ÖSD exam.', de: 'Ja — am Ende jedes Turms erhalten Sie ein Adler-Kurszertifikat mit Angabe des CEFR-Niveaus. Für ein offizielles Zertifikat bereiten wir Sie auf die ÖSD-Prüfung vor.' },
   },
   {
     q: { fa: 'چقدر طول می‌کشد تا به B1 برسم؟', en: 'How long does it take to reach B1?', de: 'Wie lange dauert es bis B1?' },

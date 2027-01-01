@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Edler | German Language Academy",
-    "desc": "Edler Academy — learn German from A1 to C1 in Persian, prepare for the ÖSD exam, and get real guidance for studying in Germany. Live and online."
+    "title": "Adler | German Language Academy",
+    "desc": "Adler Academy — learn German from A1 to C1 in Persian, prepare for the ÖSD exam, and get real guidance for studying in Germany. Live and online."
   },
   "nav": {
     "levels": "Levels",
@@ -44,7 +44,7 @@
     "score": "Score"
   },
   "hero": {
-    "kicker": "Edler German Language Academy",
+    "kicker": "Adler German Language Academy",
     "titleA": "From the gate to the summit",
     "titleB": "Conquer the German language",
     "sub": "Seven courses, five levels, one journey. From the alphabet to C1 — with grammar monsters, simulated ÖSD exams and live conversation classes.",
@@ -89,7 +89,7 @@
       },
       {
         "n": "07",
-        "title": "The Edler Summit",
+        "title": "The Adler Summit",
         "text": "Raise the flag. You are no longer a learner; you are a user of the language. Germany is no longer a country for you — it is a home."
       }
     ]
@@ -241,7 +241,7 @@
     "sub": "Phone, WhatsApp or the form — whichever suits you. We answer within one working day.",
     "callTitle": "Call us",
     "waTitle": "WhatsApp",
-    "waText": "Hello! I'm writing from the Edler website and would like to ask about German courses.",
+    "waText": "Hello! I'm writing from the Adler website and would like to ask about German courses.",
     "formTitle": "Contact form",
     "name": "Full name",
     "email": "Email",
@@ -261,7 +261,7 @@
     "ticket": "Your reference number"
   },
   "footer": {
-    "tagline": "Edler German Language Academy — from the gate to the summit.",
+    "tagline": "Adler German Language Academy — from the gate to the summit.",
     "quick": "Quick links",
     "levelsTitle": "Levels",
     "contactTitle": "Contact",
@@ -269,7 +269,7 @@
     "made": "Made in Tehran — for Persian speakers worldwide"
   },
   "enroll": {
-    "kicker": "Enrol at Edler Academy",
+    "kicker": "Enrol at Adler Academy",
     "title": "Reserve your seat today",
     "sub": "Fees, books, card number and the class schedule are all on one page. Fill in the form below and we will call you back as soon as possible.",
     "ctaForm": "Enrolment form",
@@ -296,7 +296,7 @@
     "slotEveningDesc": "90-minute sessions every other day, from 18:00 to 22:00 (Sat/Mon/Wed or Sun/Tue/Thu).",
     "slotAfternoon": "Afternoon conversation classes",
     "slotAfternoonDesc": "Open conversation groups from 14:00 to 18:00 for speaking practice, questions and grammar consolidation.",
-    "waText": "Hello, I have a question about enrolling in an Edler German course.",
+    "waText": "Hello, I have a question about enrolling in an Adler German course.",
     "formKicker": "Enrolment",
     "formTitle": "Enrolment form",
     "formSub": "Fill in the details below and we will contact you as soon as possible.",

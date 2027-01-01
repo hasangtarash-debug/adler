@@ -2,7 +2,7 @@
 // اطلاعات پایه‌ی سایت — تنها منبع حقیقت (Single Source of Truth)
 // ─────────────────────────────────────────────────────────────
 export const SITE = {
-  name: 'Edler',
+  name: 'Adler',
   nameFa: 'ادلر',
   sloganFa: 'سفر از دروازه تا قله — تسلط بر زبان آلمانی',
   sloganEn: 'From the gate to the summit — conquer the German language',
@@ -18,7 +18,7 @@ export const SITE = {
   addressEn: 'Tehran — online across Iran and the world',
   addressDe: 'Teheran — online weltweit und im Iran',
   telegram: '',
-  url: 'https://hasangtarash-debug.github.io/edler/',
+  url: 'https://hasangtarash-debug.github.io/adler/',
 } as const;
 
 export const telHref = (n: string) => `tel:+98${n.replace(/^0/, '')}`;

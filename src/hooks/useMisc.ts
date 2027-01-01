@@ -59,7 +59,7 @@ export function useTheme() {
   const [theme, setTheme] = useState<'dark' | 'light'>(() => {
     if (typeof document === 'undefined') return 'light';
     try {
-      const saved = localStorage.getItem('edler.theme');
+      const saved = localStorage.getItem('adler.theme');
       if (saved === 'dark' || saved === 'light') return saved;
     } catch { /* noop */ }
     return 'light';
@@ -67,7 +67,7 @@ export function useTheme() {
   useEffect(() => {
     const root = document.documentElement;
     root.classList.toggle('dark', theme === 'dark');
-    try { localStorage.setItem('edler.theme', theme); } catch { /* noop */ }
+    try { localStorage.setItem('adler.theme', theme); } catch { /* noop */ }
   }, [theme]);
   return { theme, toggleTheme: () => setTheme((t) => (t === 'dark' ? 'light' : 'dark')), setTheme };
 }
