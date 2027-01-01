@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import Reveal from '../ui/Reveal';
 import SectionHead from '../ui/SectionHead';
 import { GRAMMAR, type GrammarTopic } from '../../data/grammar';
-import { LEVELS } from '../../config/levels.config';
+import { CEFR_LEVELS } from '../../config/levels.config';
 import { pickLang } from '../../lib/format';
 import { useSound } from '../../hooks/useSound';
 
@@ -113,13 +113,13 @@ export default function Grammar() {
             >
               {t('grammar.all')}
             </button>
-            {LEVELS.map((l) => (
+            {CEFR_LEVELS.map((l) => (
               <button
-                key={l.id}
-                onClick={() => setLevel(l.id)}
-                className={`rounded-full border px-4 py-1.5 text-xs ${level === l.id ? 'border-flag-red bg-flag-red text-white' : 'border-[color:var(--line)]'}`}
+                key={l}
+                onClick={() => setLevel(l)}
+                className={`rounded-full border px-4 py-1.5 text-xs ${level === l ? 'border-flag-red bg-flag-red text-white' : 'border-[color:var(--line)]'}`}
               >
-                {l.id}
+                {l}
               </button>
             ))}
             <span className="self-center text-xs text-[color:var(--muted)]">

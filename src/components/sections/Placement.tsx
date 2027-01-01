@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import Reveal from '../ui/Reveal';
 import SectionHead from '../ui/SectionHead';
 import { PLACEMENT_QUESTIONS } from '../../data/placementTest';
-import { LEVELS, type LevelId } from '../../config/levels.config';
+import type { LevelId } from '../../config/levels.config';
 import { pickLang } from '../../lib/format';
 import { goTo } from '../../hooks/useRoute';
 

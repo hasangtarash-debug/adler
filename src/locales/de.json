@@ -16,7 +16,8 @@
     "story": "Geschichte",
     "testimonials": "Stimmen",
     "faq": "FAQ",
-    "newsletter": "Newsletter"
+    "newsletter": "Newsletter",
+    "enroll": "Anmeldung"
   },
   "common": {
     "play": "Ton an",
@@ -46,7 +47,7 @@
     "kicker": "Edler Deutschakademie",
     "titleA": "Vom Tor zum Gipfel",
     "titleB": "Erobere die deutsche Sprache",
-    "sub": "Fünf Türme, fünf Niveaus, eine Reise. Vom Alphabet bis C1 — mit interaktiver Grammatik, simulierten ÖSD-Prüfungen und echter Beratung fürs Studium in Deutschland.",
+    "sub": "Sieben Kurse, fünf Niveaus, eine Reise. Vom Alphabet bis C1 — mit Grammatik-Monstern, simulierten ÖSD-Prüfungen und Live-Konversationskursen.",
     "ctaA": "Kostenloser Einstufungstest",
     "ctaB": "Das Schloss der Niveaus betreten",
     "scroll": "Zum Eintreten scrollen"
@@ -94,12 +95,15 @@
     ]
   },
   "levels": {
-    "kicker": "Fünf Portale",
-    "title": "Fünf Türme, fünf Niveaus",
-    "sub": "Klicken Sie auf ein Portal, um den Weg dieses Niveaus zu sehen.",
+    "kicker": "Sieben Kurse",
+    "title": "Fünf Niveaus, sieben Kurse",
+    "sub": "Von A1 bis C1 in fünf Niveaus und sieben Kursen – Gebühren, Bücher, Stundenplan und Anmeldebedingungen jedes Kurses ansehen.",
     "duration": "Kursdauer",
     "monster": "Hüter dieses Turms",
-    "enter": "Die Grammatik dieses Niveaus ansehen"
+    "enter": "Die Grammatik dieses Niveaus ansehen",
+    "fee": "Gebühr",
+    "toman": "Toman",
+    "enroll": "Anmeldebedingungen"
   },
   "grammar": {
     "kicker": "Grammatikbibliothek",
@@ -263,5 +267,47 @@
     "contactTitle": "Kontakt",
     "rights": "Alle Rechte vorbehalten.",
     "made": "In Teheran gemacht — für persischsprachige Menschen weltweit"
+  },
+  "enroll": {
+    "kicker": "Anmeldung an der Edler Akademie",
+    "title": "Reservieren Sie noch heute Ihren Platz",
+    "sub": "Gebühren, Bücher, Kartennummer und Stundenplan auf einer Seite. Füllen Sie das Formular aus, wir melden uns schnellstmöglich bei Ihnen.",
+    "ctaForm": "Anmeldeformular",
+    "feesKicker": "Gebühren und Bücher",
+    "feesTitle": "Sieben Kurse, sieben klare Pläne",
+    "feesSub": "Die Gebühr gilt für den gesamten Kurs ohne versteckte Kosten. Bücher werden separat erworben.",
+    "sessions": "Sitzungen",
+    "duration": "Dauer",
+    "fee": "Gebühr",
+    "toman": "Toman",
+    "books": "Kursbücher",
+    "payTitle": "Zahlung der Gebühr",
+    "paySub": "Überweisen Sie die Gebühr auf die untenstehende Kartennummer und senden Sie uns die Quittung per WhatsApp, damit Ihre Anmeldung bestätigt wird.",
+    "cardLabel": "Kartennummer",
+    "cardHolder": "Inhaber",
+    "bank": "Bank",
+    "bankName": "Saman",
+    "copyCard": "Kartennummer kopieren",
+    "copied": "Kopiert!",
+    "payNote": "Bitte senden Sie uns nach der Überweisung Ihren vollständigen Namen, den Kurs und die Referenznummer per WhatsApp oder E-Mail.",
+    "scheduleTitle": "Stundenplan",
+    "scheduleSub": "Alle Kurse finden live und online statt.",
+    "slotEvening": "Hauptkurse – drei Sitzungen pro Woche",
+    "slotEveningDesc": "90-minütige Sitzungen jeden zweiten Tag von 18:00 bis 22:00 (Sa/Mo/Mi oder So/Di/Do).",
+    "slotAfternoon": "Konversationskurse am Nachmittag",
+    "slotAfternoonDesc": "Offene Konversationsgruppen von 14:00 bis 18:00 zum Sprechen, für Fragen und Grammatikvertiefung.",
+    "waText": "Hallo, ich habe eine Frage zur Anmeldung für einen Deutschkurs bei Edler.",
+    "formKicker": "Anmeldung",
+    "formTitle": "Anmeldeformular",
+    "formSub": "Füllen Sie die Angaben aus, wir melden uns schnellstmöglich.",
+    "formCourse": "Kurs",
+    "formSlot": "Wunschzeit",
+    "formMessage": "Anmerkungen (optional)",
+    "formSubmit": "Anmeldung senden",
+    "slots": {
+      "evening": "Hauptkurse (18–22)",
+      "afternoon": "Nachmittagskonversation (14–18)",
+      "any": "Keine Präferenz"
+    }
   }
 }

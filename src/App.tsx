@@ -16,6 +16,7 @@ import Faq from './components/sections/Faq';
 import Blog from './components/sections/Blog';
 import Newsletter from './components/sections/Newsletter';
 import Contact from './components/sections/Contact';
+import Enroll from './components/sections/Enroll';
 import { useLenis, scrollToId } from './hooks/useLenis';
 import { consumePending, useRoute } from './hooks/useRoute';
 import { usePrefersReducedMotion } from './hooks/useMisc';
@@ -74,6 +75,7 @@ export default function App() {
             {route === 'faq' && <Faq />}
             {route === 'blog' && <Blog />}
             {route === 'newsletter' && <Newsletter />}
+            {route === 'enroll' && <Enroll />}
           </div>
         )}
       </main>

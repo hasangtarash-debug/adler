@@ -20,6 +20,12 @@ export function pickLang<T extends { fa: string; en: string; de: string }>(obj: 
   return obj.fa;
 }
 
+/** مبلغ تومان را با جداکننده‌ی هزارگان و ارقام متناسب با زبان برمی‌گرداند. */
+export function formatToman(value: number, lang: string): string {
+  const grouped = value.toLocaleString('en-US');
+  return lang === 'fa' ? faDigits(grouped).replace(/,/g, '٬') : grouped;
+}
+
 /** شمارشگرهای لاتین (۰۱، ۰۲...) برای فهرست‌ها */
 export function pad2(n: number, lang: string): string {
   const s = n < 10 ? `0${n}` : String(n);

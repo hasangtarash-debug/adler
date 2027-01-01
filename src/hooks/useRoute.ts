@@ -4,7 +4,7 @@ import { scrollToId } from './useLenis';
 /** بخش‌هایی که در صفحه‌ی اصلی می‌مانند (لنگر درون‌صفحه‌ای). */
 export const HOME_SECTIONS = ['levels', 'placement', 'contact'] as const;
 /** بخش‌هایی که صفحه‌ی مستقل دارند و از منو باز می‌شوند. */
-export const PAGE_SECTIONS = ['story', 'grammar', 'osd', 'teachers', 'testimonials', 'faq', 'blog', 'newsletter'] as const;
+export const PAGE_SECTIONS = ['story', 'grammar', 'osd', 'teachers', 'testimonials', 'faq', 'blog', 'newsletter', 'enroll'] as const;
 
 export type PageSection = (typeof PAGE_SECTIONS)[number];
 export type Route = 'home' | PageSection;

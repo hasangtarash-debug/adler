@@ -16,7 +16,8 @@
     "story": "Story",
     "testimonials": "Testimonials",
     "faq": "FAQ",
-    "newsletter": "Newsletter"
+    "newsletter": "Newsletter",
+    "enroll": "Enroll"
   },
   "common": {
     "play": "Play sound",
@@ -46,7 +47,7 @@
     "kicker": "Edler German Language Academy",
     "titleA": "From the gate to the summit",
     "titleB": "Conquer the German language",
-    "sub": "Five towers, five levels, one journey. From the alphabet to C1 — with interactive grammar, simulated ÖSD exams and real consulting for studying in Germany.",
+    "sub": "Seven courses, five levels, one journey. From the alphabet to C1 — with grammar monsters, simulated ÖSD exams and live conversation classes.",
     "ctaA": "Take the free placement test",
     "ctaB": "Enter the castle of levels",
     "scroll": "Scroll to enter"
@@ -94,12 +95,15 @@
     ]
   },
   "levels": {
-    "kicker": "Five portals",
-    "title": "Five towers, five levels",
-    "sub": "Five towers, five levels, one journey. From the alphabet to C1 — with interactive grammar and simulated ÖSD exams.",
+    "kicker": "Seven courses",
+    "title": "Five levels, seven courses",
+    "sub": "From A1 to C1 across five levels and seven courses — see fees, books, class schedule and enrolment details for each course.",
     "duration": "Course length",
     "monster": "Guardian of this tower",
-    "enter": "See the grammar of this level"
+    "enter": "See the grammar of this level",
+    "fee": "Fee",
+    "toman": "Toman",
+    "enroll": "Enrolment details"
   },
   "grammar": {
     "kicker": "Grammar library",
@@ -263,5 +267,47 @@
     "contactTitle": "Contact",
     "rights": "All rights reserved.",
     "made": "Made in Tehran — for Persian speakers worldwide"
+  },
+  "enroll": {
+    "kicker": "Enrol at Edler Academy",
+    "title": "Reserve your seat today",
+    "sub": "Fees, books, card number and the class schedule are all on one page. Fill in the form below and we will call you back as soon as possible.",
+    "ctaForm": "Enrolment form",
+    "feesKicker": "Fees and books",
+    "feesTitle": "Seven courses, seven clear plans",
+    "feesSub": "Each fee covers the whole course with no hidden costs. Books are purchased separately.",
+    "sessions": "Sessions",
+    "duration": "Duration",
+    "fee": "Fee",
+    "toman": "Toman",
+    "books": "Course books",
+    "payTitle": "Paying the fee",
+    "paySub": "Transfer the fee to the card number below and send us the receipt on WhatsApp so your enrolment is confirmed.",
+    "cardLabel": "Card number",
+    "cardHolder": "Holder",
+    "bank": "Bank",
+    "bankName": "Saman",
+    "copyCard": "Copy card number",
+    "copied": "Copied!",
+    "payNote": "After the transfer, please send us your full name, course and transfer reference on WhatsApp or by email.",
+    "scheduleTitle": "Class schedule",
+    "scheduleSub": "All classes are live and online.",
+    "slotEvening": "Main classes — three sessions a week",
+    "slotEveningDesc": "90-minute sessions every other day, from 18:00 to 22:00 (Sat/Mon/Wed or Sun/Tue/Thu).",
+    "slotAfternoon": "Afternoon conversation classes",
+    "slotAfternoonDesc": "Open conversation groups from 14:00 to 18:00 for speaking practice, questions and grammar consolidation.",
+    "waText": "Hello, I have a question about enrolling in an Edler German course.",
+    "formKicker": "Enrolment",
+    "formTitle": "Enrolment form",
+    "formSub": "Fill in the details below and we will contact you as soon as possible.",
+    "formCourse": "Course",
+    "formSlot": "Preferred time",
+    "formMessage": "Notes (optional)",
+    "formSubmit": "Send enrolment request",
+    "slots": {
+      "evening": "Main classes (18–22)",
+      "afternoon": "Afternoon conversation (14–18)",
+      "any": "No preference"
+    }
   }
 }
